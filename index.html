@@ -3,144 +3,1767 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NizOlive UK | Premium Turkish Extra Virgin Olive Oil</title>
-<meta name="description" content="Premium cold-pressed extra virgin olive oils rooted in Anatolian heritage.">
-<link rel="stylesheet" href="styles.css">
+<title>NizOlive UK — Award-Winning Turkish Early Harvest Extra Virgin Olive Oil</title>
+<meta name="description" content="Single-estate, early-harvest Turkish Memecik extra virgin olive oil from our family grove in Aydın. Independently lab tested (ISO/IEC 17025): 494 mg/kg polyphenols, 0.25% acidity. London IOOC Gold, Japan JOOP Gold (x2). Free UK delivery over £49 or Click & Collect at Longa Café Cardiff.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-obsidian: #0B0B0A;
+    --bg-charcoal: #141412;
+    --bg-card-dark: #1B1A17;
+    --bg-ivory: #F6F2EA;
+    --bg-ivory-card: #FFFFFF;
+    --gold: #C6A259;
+    --gold-hover: #D8B772;
+    --gold-muted: rgba(198, 162, 89, 0.24);
+    --olive-deep: #2F4F34;
+    --olive-soft: #E8F0E8;
+    --ink-light: #F7F5F0;
+    --ink-light-muted: #ADA79C;
+    --ink-dark: #141412;
+    --ink-dark-muted: #5A554C;
+    --border-dark: rgba(247, 245, 240, 0.12);
+    --border-ivory: rgba(20, 20, 18, 0.12);
+    --shadow-luxury: 0 24px 60px rgba(0, 0, 0, 0.4);
+    --shadow-ivory: 0 12px 32px rgba(20, 20, 18, 0.06);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg-obsidian);
+    color: var(--ink-light);
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, .serif { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; margin: 0; }
+  .container { max-width: 1220px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 44px); }
+  .section { padding: clamp(56px, 7.5vw, 100px) 0; }
+  .bg-obsidian { background: var(--bg-obsidian); color: var(--ink-light); }
+  .bg-charcoal { background: var(--bg-charcoal); color: var(--ink-light); }
+  .bg-ivory { background: var(--bg-ivory); color: var(--ink-dark); }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .bg-ivory .eyebrow { color: #9A7730; }
+  .section-title { font-size: clamp(1.9rem, 3.3vw, 2.8rem); line-height: 1.14; margin-bottom: 14px; }
+  .section-sub { font-size: 1.02rem; max-width: 62ch; color: var(--ink-light-muted); margin: 0 0 32px; }
+  .bg-ivory .section-sub { color: var(--ink-dark-muted); }
+  .center { text-align: center; }
+  .center .section-sub { margin-left: auto; margin-right: auto; }
+  .rule { width: 48px; height: 2px; background: var(--gold); margin: 16px 0 22px; }
+  .center .rule { margin-left: auto; margin-right: auto; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 26px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+  .btn-gold { background: var(--gold); color: #0B0B0A; border-color: var(--gold); }
+  .btn-gold:hover { background: var(--gold-hover); border-color: var(--gold-hover); transform: translateY(-1px); }
+  .btn-dark { background: #141412; color: #F7F5F0; border-color: #141412; }
+  .btn-dark:hover { background: #2A2824; }
+  .btn-ghost { background: transparent; color: var(--ink-light); border-color: rgba(247, 245, 240, 0.4); }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+  .btn-ghost-dark { background: transparent; color: var(--ink-dark); border-color: rgba(20, 20, 18, 0.35); }
+  .btn-ghost-dark:hover { border-color: #141412; background: rgba(20, 20, 18, 0.05); }
+  .btn-full { width: 100%; }
+
+  /* Preview Ribbon & Announcement Bar */
+  .preview-ribbon {
+    background: #1E1C18;
+    color: var(--ink-light-muted);
+    font-size: 0.74rem;
+    padding: 7px 16px;
+    text-align: center;
+    border-bottom: 1px solid var(--border-dark);
+  }
+  .preview-ribbon strong { color: var(--gold); }
+  .preview-ribbon a { color: var(--ink-light); text-decoration: underline; margin-left: 8px; }
+
+  .announce-bar {
+    background: var(--gold);
+    color: #0B0B0A;
+    text-align: center;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 9px 16px;
+  }
+
+  /* Sticky Header */
+  header.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: rgba(11, 11, 10, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--gold-muted);
+  }
+  .nav-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    gap: 16px;
+  }
+  .nav-links { display: flex; align-items: center; gap: 22px; font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-light-muted); }
+  .nav-links a:hover { color: var(--gold); }
+  .brand { font-family: 'DM Serif Display', serif; font-size: 1.65rem; color: #FFF; letter-spacing: 0.02em; display: inline-flex; align-items: baseline; gap: 5px; }
+  .brand .uk-tag { font-family: 'DM Sans', sans-serif; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.14em; color: var(--gold); text-transform: uppercase; }
+  .nav-actions { display: flex; align-items: center; gap: 12px; }
+  .cart-trigger {
+    background: transparent;
+    color: var(--ink-light);
+    border: 1px solid var(--gold-muted);
+    padding: 9px 15px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .cart-trigger:hover { border-color: var(--gold); color: var(--gold); }
+  .cart-badge {
+    background: var(--gold);
+    color: #0B0B0A;
+    font-weight: 700;
+    font-size: 0.72rem;
+    min-width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5px;
+  }
+  @media (max-width: 920px) { .nav-links { display: none; } .mobile-menu-btn { display: inline-flex; } }
+  @media (max-width: 560px) { .nav-club-btn { display: none; } }
+  .mobile-menu-btn {
+    display: none;
+    background: transparent;
+    color: var(--ink-light);
+    border: 1px solid var(--border-dark);
+    padding: 8px 11px;
+    border-radius: 2px;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .mobile-nav-panel {
+    display: none;
+    background: #0E0E0D;
+    border-bottom: 1px solid var(--gold-muted);
+    padding: 14px clamp(18px, 4vw, 44px);
+  }
+  .mobile-nav-panel.open { display: flex; flex-direction: column; gap: 10px; }
+  .mobile-nav-panel a { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-light-muted); padding: 4px 0; }
+
+  /* Section 2: Hero */
+  .hero {
+    position: relative;
+    background: linear-gradient(100deg, rgba(11,11,10,0.92) 0%, rgba(11,11,10,0.82) 52%, rgba(11,11,10,0.62) 100%),
+                url('/images/hero-terraced-hillside.jpg') center/cover no-repeat;
+    padding: clamp(52px, 7vw, 96px) 0 clamp(60px, 8vw, 100px);
+    overflow: hidden;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: clamp(28px, 5vw, 64px);
+    align-items: center;
+  }
+  .hero-pill {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--gold-muted);
+    background: rgba(198, 162, 89, 0.1);
+    color: var(--gold);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-size: clamp(2.35rem, 4.7vw, 3.85rem);
+    line-height: 1.08;
+    margin-bottom: 18px;
+    color: #FFF;
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero-sub {
+    font-size: 1.06rem;
+    color: #DDD7CB;
+    max-width: 56ch;
+    margin: 0 0 28px;
+  }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+  .hero-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    font-size: 0.82rem;
+    color: var(--ink-light-muted);
+  }
+  .hero-trust span { display: inline-flex; align-items: center; gap: 6px; }
+  .hero-trust strong { color: var(--gold); }
+
+  .hero-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-bottle-wrap {
+    position: relative;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-bottle-wrap::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(198,162,89,0.26) 0%, rgba(198,162,89,0) 72%);
+    pointer-events: none;
+  }
+  .hero-bottle-wrap img {
+    position: relative;
+    max-height: 410px;
+    width: auto;
+    border-radius: 6px;
+    border: 1px solid var(--gold-muted);
+    box-shadow: 0 28px 54px rgba(0,0,0,0.75);
+  }
+  .hero-spec-card {
+    margin-top: -12px;
+    position: relative;
+    z-index: 2;
+    background: rgba(20, 20, 18, 0.9);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--gold-muted);
+    padding: 12px 20px;
+    border-radius: 4px;
+    display: flex;
+    gap: 18px;
+    font-size: 0.78rem;
+    text-align: center;
+  }
+  .hero-spec-card div strong { display: block; color: var(--gold); font-size: 0.95rem; }
+  .hero-spec-card div span { color: var(--ink-light-muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: 1fr; text-align: left; }
+    .hero-bottle-wrap img { max-height: 310px; }
+  }
+
+  /* Section 3: Proof Bar */
+  .proof-bar {
+    background: var(--bg-charcoal);
+    border-top: 1px solid var(--border-dark);
+    border-bottom: 1px solid var(--border-dark);
+    padding: 26px 0;
+  }
+  .proof-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+  .proof-item {
+    border-left: 1px solid var(--gold-muted);
+    padding-left: 16px;
+  }
+  .proof-item:first-child { border-left: none; padding-left: 0; }
+  .proof-item strong { display: block; color: #FFF; font-size: 0.95rem; margin-bottom: 2px; }
+  .proof-item span { font-size: 0.78rem; color: var(--ink-light-muted); }
+  @media (max-width: 900px) {
+    .proof-grid { grid-template-columns: repeat(2, 1fr); }
+    .proof-item { border-left: none; padding-left: 0; border-bottom: 1px solid var(--border-dark); padding-bottom: 12px; }
+  }
+
+  /* Section 4: Flagship Interactive Buy Box */
+  .buybox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    gap: clamp(28px, 5vw, 56px);
+    align-items: start;
+  }
+  .stage-card {
+    background: var(--bg-ivory-card);
+    border: 1px solid var(--border-ivory);
+    border-radius: 4px;
+    padding: 36px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 440px;
+    box-shadow: var(--shadow-ivory);
+    position: relative;
+  }
+  .stage-card img { max-height: 370px; width: auto; object-fit: contain; transition: transform 0.25s ease; }
+  .stage-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: #141412;
+    color: var(--gold);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 11px;
+    border-radius: 2px;
+  }
+  .thumb-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+  .thumb-btn {
+    background: #FFF;
+    border: 1px solid var(--border-ivory);
+    border-radius: 4px;
+    padding: 8px;
+    height: 76px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .thumb-btn.active, .thumb-btn:hover { border-color: #141412; }
+  .thumb-btn img { max-height: 58px; width: auto; object-fit: contain; }
+
+  .buybox-panel {
+    background: var(--bg-ivory-card);
+    border: 1px solid var(--border-ivory);
+    border-radius: 4px;
+    padding: clamp(24px, 3vw, 36px);
+    box-shadow: var(--shadow-ivory);
+  }
+  .batch-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--olive-soft);
+    color: var(--olive-deep);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .buybox-title { font-size: clamp(1.7rem, 2.6vw, 2.2rem); line-height: 1.15; margin-bottom: 6px; color: var(--ink-dark); }
+  .buybox-rating { font-size: 0.86rem; color: var(--ink-dark-muted); margin-bottom: 20px; }
+  .buybox-rating .stars { color: #B88B2B; letter-spacing: 2px; margin-right: 6px; }
+
+  .field-label { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-dark-muted); margin-bottom: 8px; display: block; }
+  .size-pills { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 20px; }
+  .size-pill {
+    border: 1px solid var(--border-ivory);
+    background: #FAF8F4;
+    padding: 10px 8px;
+    border-radius: 3px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .size-pill strong { display: block; font-size: 0.88rem; color: var(--ink-dark); }
+  .size-pill span { font-size: 0.76rem; color: var(--ink-dark-muted); }
+  .size-pill.active { border-color: #141412; background: #141412; }
+  .size-pill.active strong { color: #FFF; }
+  .size-pill.active span { color: var(--gold); }
+
+  .mode-cards { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+  .mode-card {
+    border: 1.5px solid var(--border-ivory);
+    border-radius: 4px;
+    padding: 15px 16px;
+    cursor: pointer;
+    background: #FFF;
+    transition: all 0.15s;
+    position: relative;
+  }
+  .mode-card.active { border-color: #9A7730; background: #FCF9F2; }
+  .mode-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .mode-left { display: flex; align-items: center; gap: 10px; }
+  .radio-dot {
+    width: 18px; height: 18px; border-radius: 50%; border: 2px solid #999; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .mode-card.active .radio-dot { border-color: #9A7730; }
+  .mode-card.active .radio-dot::after { content: ''; width: 9px; height: 9px; border-radius: 50%; background: #9A7730; }
+  .mode-tag {
+    display: inline-block; background: #141412; color: var(--gold); font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 7px; border-radius: 2px; margin-left: 6px;
+  }
+  .mode-price { text-align: right; }
+  .mode-price .now { font-family: 'DM Serif Display', serif; font-size: 1.45rem; color: var(--ink-dark); }
+  .mode-price .was { font-size: 0.85rem; color: var(--ink-dark-muted); text-decoration: line-through; margin-right: 6px; }
+  .mode-perks { margin: 10px 0 0 28px; padding: 0; list-style: none; font-size: 0.82rem; color: var(--ink-dark-muted); }
+  .mode-perks li { margin-bottom: 4px; }
+  .mode-perks li::before { content: '✓ '; color: var(--olive-deep); font-weight: 700; }
+  .freq-select {
+    margin: 10px 0 0 28px;
+    padding: 7px 10px;
+    font-size: 0.82rem;
+    border: 1px solid var(--border-ivory);
+    border-radius: 3px;
+    background: #FFF;
+    font-family: inherit;
+  }
+  .buybox-micro {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border-ivory);
+    font-size: 0.78rem;
+    color: var(--ink-dark-muted);
+  }
+  @media (max-width: 860px) {
+    .buybox-grid { grid-template-columns: 1fr; }
+    .size-pills { grid-template-columns: repeat(2, 1fr); }
+    .size-pills .size-pill:last-child { grid-column: 1 / -1; }
+  }
+
+  /* Section 5: Comparison Matrix */
+  .compare-wrap { overflow-x: auto; margin-top: 28px; }
+  .compare-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  .compare-table th, .compare-table td {
+    padding: 16px 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-dark);
+  }
+  .compare-table th {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-light-muted);
+  }
+  .compare-table .col-niz {
+    background: #1B1914;
+    border-left: 1.5px solid var(--gold);
+    border-right: 1.5px solid var(--gold);
+    color: #FFF;
+  }
+  .compare-table thead .col-niz {
+    border-top: 1.5px solid var(--gold);
+    color: var(--gold);
+    font-size: 0.88rem;
+  }
+  .compare-table tbody tr:last-child .col-niz { border-bottom: 1.5px solid var(--gold); }
+  .tick { color: var(--gold); font-weight: 700; margin-right: 6px; }
+  .cross { color: #8C5A55; font-weight: 700; margin-right: 6px; }
+
+  /* Section 6: Early vs Ripe Picker */
+  .harvest-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; }
+  .harvest-card {
+    background: var(--bg-card-dark);
+    border: 1px solid var(--border-dark);
+    border-radius: 4px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .harvest-card.featured { border-color: var(--gold-muted); }
+  .harvest-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .harvest-top img { height: 110px; width: auto; object-fit: contain; border-radius: 4px; }
+  .harvest-img-mat { background: #F6F2EA; padding: 8px 12px; border-radius: 4px; border: 1px solid var(--gold-muted); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .meter { margin-bottom: 10px; }
+  .meter-label { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--ink-light-muted); margin-bottom: 4px; }
+  .meter-track { height: 6px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; }
+  .meter-fill { height: 100%; background: var(--gold); border-radius: 999px; }
+  .chart-toggle-box { margin-top: 24px; text-align: center; }
+  .chart-drawer { display: none; margin-top: 20px; background: #0B0B0A; border: 1px solid var(--gold-muted); padding: 14px; border-radius: 4px; max-width: 820px; margin-left: auto; margin-right: auto; }
+  .chart-drawer.open { display: block; }
+  @media (max-width: 780px) { .harvest-grid { grid-template-columns: 1fr; } }
+
+  /* Section 7: Bundles & Pantry */
+  .bundle-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 24px; }
+  .product-card {
+    background: var(--bg-ivory-card);
+    border: 1px solid var(--border-ivory);
+    border-radius: 4px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-ivory);
+    position: relative;
+  }
+  .product-card.highlight { border: 1.5px solid #9A7730; }
+  .card-tag {
+    position: absolute; top: 14px; left: 14px;
+    background: #141412; color: var(--gold);
+    font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 4px 8px; border-radius: 2px;
+  }
+  .card-img-box {
+    height: 175px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding-top: 16px;
+  }
+  .card-img-box img { max-height: 150px; width: auto; object-fit: contain; }
+  .product-card h3 { font-size: 1.2rem; color: var(--ink-dark); margin-bottom: 6px; line-height: 1.25; }
+  .product-card .desc { font-size: 0.84rem; color: var(--ink-dark-muted); margin: 0 0 14px; flex: 1; }
+  .price-line { display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px; }
+  .price-line .p-now { font-family: 'DM Serif Display', serif; font-size: 1.45rem; color: var(--ink-dark); }
+  .price-line .p-was { font-size: 0.85rem; color: var(--ink-dark-muted); text-decoration: line-through; }
+  .price-line .p-save { font-size: 0.72rem; font-weight: 700; color: var(--olive-deep); background: var(--olive-soft); padding: 2px 7px; border-radius: 2px; }
+
+  .pantry-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+  .pantry-card {
+    background: #FFF;
+    border: 1px solid var(--border-ivory);
+    border-radius: 4px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .pantry-card img { height: 105px; width: auto; object-fit: contain; margin-bottom: 10px; }
+  .pantry-card h4 { margin: 0 0 4px; font-size: 0.92rem; color: var(--ink-dark); }
+  .pantry-card .p-meta { font-size: 0.78rem; color: var(--ink-dark-muted); margin-bottom: 8px; flex: 1; }
+  .pantry-card .p-val { font-family: 'DM Serif Display', serif; font-size: 1.2rem; margin-bottom: 10px; }
+  .gift-strip {
+    margin-top: 26px;
+    background: #141412;
+    color: #F7F5F0;
+    padding: 14px 20px;
+    border-radius: 4px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 28px;
+    font-size: 0.84rem;
+  }
+  .gift-strip span strong { color: var(--gold); }
+  @media (max-width: 1060px) { .bundle-grid { grid-template-columns: repeat(2, 1fr); } .pantry-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .bundle-grid { grid-template-columns: 1fr; } .pantry-grid { grid-template-columns: 1fr; } }
+
+  /* Section 8: Awards & ISO */
+  .split-2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 56px); align-items: center; }
+  .iso-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 24px; }
+  .iso-badge {
+    border: 1px solid var(--gold-muted);
+    background: rgba(198,162,89,0.08);
+    padding: 8px 14px;
+    border-radius: 3px;
+    font-size: 0.78rem;
+  }
+  .iso-badge strong { display: block; color: var(--gold); font-size: 0.84rem; }
+  .cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 14px;
+    margin-top: 32px;
+  }
+  .cert-card {
+    background: #FFF;
+    border-radius: 4px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: transform 0.2s;
+  }
+  .cert-card:hover { transform: translateY(-3px); }
+  .cert-card img { height: 120px; width: auto; object-fit: contain; }
+  .cert-card span { font-size: 0.7rem; font-weight: 600; color: #333; margin-top: 8px; line-height: 1.25; }
+  @media (max-width: 820px) { .split-2 { grid-template-columns: 1fr; } }
+
+  /* Section 9: Longa Café Cardiff */
+  .cafe-img-wrap { position: relative; border-radius: 4px; overflow: hidden; box-shadow: var(--shadow-ivory); }
+  .cafe-img-wrap img { width: 100%; height: 420px; object-fit: cover; }
+  .cafe-badge {
+    position: absolute; bottom: 18px; left: 18px;
+    background: rgba(11,11,10,0.92); color: var(--gold);
+    border: 1px solid var(--gold-muted);
+    padding: 10px 16px; border-radius: 3px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .perk-list { display: grid; gap: 14px; margin: 22px 0 26px; }
+  .perk-box {
+    background: #FFF; border: 1px solid var(--border-ivory); border-radius: 4px; padding: 15px 18px;
+  }
+  .perk-box strong { display: block; color: var(--ink-dark); font-size: 0.95rem; margin-bottom: 3px; }
+  .perk-box p { margin: 0; font-size: 0.86rem; color: var(--ink-dark-muted); }
+
+  /* Section 10: Guarantee & Lead Magnet */
+  .guarantee-box {
+    border: 1.5px solid var(--gold);
+    background: linear-gradient(135deg, rgba(198,162,89,0.1) 0%, rgba(20,20,18,0.95) 100%);
+    border-radius: 4px;
+    padding: clamp(26px, 4vw, 44px);
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto 44px;
+  }
+  .lead-magnet-box {
+    background: var(--bg-card-dark);
+    border: 1px solid var(--border-dark);
+    border-radius: 4px;
+    padding: clamp(24px, 4vw, 40px);
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 28px;
+    align-items: center;
+  }
+  .lead-form { display: flex; flex-direction: column; gap: 10px; }
+  .lead-form input[type="text"], .lead-form input[type="email"] {
+    background: var(--bg-obsidian); border: 1px solid var(--border-dark); color: #FFF; padding: 12px 14px; border-radius: 2px; font-family: inherit; font-size: 0.92rem;
+  }
+  .gdpr-row { display: flex; align-items: flex-start; gap: 8px; font-size: 0.76rem; color: var(--ink-light-muted); }
+  .gdpr-row input { margin-top: 3px; }
+  @media (max-width: 780px) { .lead-magnet-box { grid-template-columns: 1fr; } }
+
+  /* Section 11: FAQ Accordion */
+  .faq-list { max-width: 820px; margin: 28px auto 0; display: grid; gap: 10px; }
+  details.faq-item {
+    background: var(--bg-card-dark);
+    border: 1px solid var(--border-dark);
+    border-radius: 4px;
+    padding: 16px 20px;
+  }
+  details.faq-item[open] { border-color: var(--gold-muted); }
+  details.faq-item summary {
+    font-weight: 600; font-size: 0.98rem; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  details.faq-item summary::after { content: '+'; color: var(--gold); font-size: 1.3rem; font-weight: 400; }
+  details.faq-item[open] summary::after { content: '−'; }
+  details.faq-item p { margin: 12px 0 0; font-size: 0.9rem; color: var(--ink-light-muted); }
+
+  /* Section 12: Live Longa Café Packing Tablet App + Stripe/Neon Architecture */
+  .ops-card {
+    background: #141310;
+    border: 1px solid var(--gold-muted);
+    border-radius: 6px;
+    padding: clamp(20px, 3.5vw, 34px);
+  }
+  .tablet-shell {
+    background: #0B0B0A;
+    border: 2px solid #2C2922;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-top: 22px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+  }
+  .tablet-topbar {
+    background: #161512;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border-dark);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .live-dot {
+    display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #2ECC71;
+    box-shadow: 0 0 8px rgba(46,204,113,0.75); margin-right: 7px;
+  }
+  .tablet-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid var(--border-dark);
+    background: #11100E;
+  }
+  .t-stat { padding: 14px 18px; border-right: 1px solid var(--border-dark); }
+  .t-stat:last-child { border-right: none; }
+  .t-stat span { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-light-muted); }
+  .t-stat strong { font-family: 'DM Serif Display', serif; font-size: 1.5rem; color: #FFF; }
+  .tablet-tabs {
+    display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 20px; border-bottom: 1px solid var(--border-dark); background: #141310;
+  }
+  .t-tab {
+    background: #1C1B17; color: var(--ink-light-muted); border: 1px solid var(--border-dark);
+    padding: 7px 14px; border-radius: 999px; font-size: 0.76rem; font-weight: 600; cursor: pointer;
+  }
+  .t-tab.active { background: var(--gold); color: #0B0B0A; border-color: var(--gold); }
+  .order-queue { padding: 18px 20px; display: grid; gap: 14px; }
+  .order-row {
+    background: #171612;
+    border: 1px solid var(--border-dark);
+    border-radius: 6px;
+    padding: 16px 18px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr auto;
+    gap: 16px;
+    align-items: center;
+  }
+  .order-row.status-new { border-left: 4px solid var(--gold); }
+  .order-row.status-packing { border-left: 4px solid #3498DB; }
+  .order-row.status-ready { border-left: 4px solid #2ECC71; }
+  .order-row.status-done { border-left: 4px solid #555; opacity: 0.72; }
+  .status-pill {
+    display: inline-block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 3px 9px; border-radius: 2px; margin-right: 8px;
+  }
+  .pill-new { background: rgba(198,162,89,0.2); color: var(--gold); }
+  .pill-packing { background: rgba(52,152,219,0.2); color: #5DADE2; }
+  .pill-ready { background: rgba(46,204,113,0.2); color: #2ECC71; }
+  .pill-done { background: rgba(255,255,255,0.1); color: #AAA; }
+  .fulfil-tag {
+    display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 2px;
+    background: rgba(255,255,255,0.07); color: #DDD;
+  }
+  .order-actions { display: flex; flex-direction: column; gap: 8px; min-width: 195px; }
+  .order-log { font-size: 0.76rem; color: var(--ink-light-muted); margin-top: 6px; }
+  .arch-drawer {
+    margin-top: 18px; background: #0E0E0C; border: 1px solid var(--border-dark); border-radius: 4px; padding: 16px 18px;
+  }
+  .arch-drawer summary { cursor: pointer; font-weight: 600; color: var(--gold); font-size: 0.9rem; }
+  .arch-code {
+    background: #070706; border: 1px solid var(--border-dark); border-radius: 4px; padding: 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; color: #DDD7CB;
+    overflow-x: auto; margin-top: 12px; white-space: pre;
+  }
+  @media (max-width: 860px) {
+    .tablet-stats { grid-template-columns: repeat(2, 1fr); }
+    .order-row { grid-template-columns: 1fr; }
+    .order-actions { flex-direction: row; flex-wrap: wrap; }
+  }
+
+  /* Stripe Checkout Modal & 4x6 Royal Mail Label Modal */
+  .modal-overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.78); z-index: 120;
+    display: none; align-items: center; justify-content: center; padding: 18px;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal-box {
+    background: #161512; color: #F7F5F0; border: 1px solid var(--gold-muted);
+    border-radius: 8px; width: min(480px, 100%); max-height: 92vh; overflow-y: auto; padding: 24px;
+    box-shadow: 0 28px 70px rgba(0,0,0,0.7);
+  }
+  .modal-box h3 { font-size: 1.5rem; margin-bottom: 6px; }
+  .modal-field { margin-bottom: 12px; }
+  .modal-field label { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-light-muted); margin-bottom: 5px; }
+  .modal-field input {
+    width: 100%; background: #0B0B0A; border: 1px solid var(--border-dark); color: #FFF;
+    padding: 10px 12px; border-radius: 3px; font-family: inherit; font-size: 0.9rem;
+  }
+  .rm-label {
+    background: #FFF; color: #000; padding: 18px; border-radius: 4px; font-family: ui-monospace, Menlo, monospace; font-size: 0.8rem;
+  }
+  .rm-label-head { display: flex; justify-content: space-between; border-bottom: 2px solid #000; padding-bottom: 8px; margin-bottom: 10px; font-weight: 700; }
+  .rm-barcode { height: 42px; background: repeating-linear-gradient(90deg, #000 0 2px, #FFF 2px 4px, #000 4px 7px, #FFF 7px 9px); margin: 12px 0; }
+
+  /* Footer */
+  footer.site-footer {
+    background: #070706;
+    border-top: 1px solid var(--border-dark);
+    padding: 56px 0 90px;
+    font-size: 0.86rem;
+    color: var(--ink-light-muted);
+  }
+  .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 28px; }
+  .footer-grid h4 { color: #FFF; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.12em; margin: 0 0 12px; }
+  .footer-grid ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 7px; }
+  .footer-grid a:hover { color: var(--gold); }
+  @media (max-width: 820px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+
+  /* Slide-out Interactive Cart Drawer */
+  .drawer-backdrop {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.68); z-index: 90; display: none;
+  }
+  .drawer-backdrop.open { display: block; }
+  .cart-drawer {
+    position: fixed; top: 0; right: -440px; width: min(420px, 100vw); height: 100vh;
+    background: #141412; color: #F7F5F0; z-index: 100; border-left: 1px solid var(--gold-muted);
+    display: flex; flex-direction: column; transition: right 0.25s ease;
+  }
+  .cart-drawer.open { right: 0; }
+  .drawer-head { padding: 18px 20px; border-bottom: 1px solid var(--border-dark); display: flex; justify-content: space-between; align-items: center; }
+  .drawer-ship-bar { padding: 12px 20px; background: #1B1A16; border-bottom: 1px solid var(--border-dark); font-size: 0.82rem; }
+  .ship-track { height: 6px; background: rgba(255,255,255,0.1); border-radius: 999px; overflow: hidden; margin-top: 7px; }
+  .ship-fill { height: 100%; background: var(--gold); width: 0%; transition: width 0.25s; }
+  .drawer-fulfil { padding: 12px 20px; border-bottom: 1px solid var(--border-dark); display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .fulfil-btn {
+    padding: 8px 10px; font-size: 0.76rem; font-weight: 600; border-radius: 3px; cursor: pointer;
+    background: #1B1A16; color: var(--ink-light-muted); border: 1px solid var(--border-dark); text-align: center;
+  }
+  .fulfil-btn.active { border-color: var(--gold); color: var(--gold); background: rgba(198,162,89,0.1); }
+  .drawer-items { flex: 1; overflow-y: auto; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; }
+  .cart-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-dark); }
+  .cart-item h5 { margin: 0 0 2px; font-size: 0.88rem; }
+  .cart-item span { font-size: 0.78rem; color: var(--ink-light-muted); }
+  .qty-ctrl { display: inline-flex; align-items: center; gap: 8px; }
+  .qty-ctrl button { width: 24px; height: 24px; background: #222; color: #FFF; border: 1px solid var(--border-dark); cursor: pointer; border-radius: 2px; }
+  .drawer-upsell {
+    padding: 12px 20px;
+    background: #191814;
+    border-top: 1px solid var(--gold-muted);
+    display: none;
+  }
+  .drawer-upsell.show { display: block; }
+  .upsell-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+  .upsell-btn {
+    background: #23211C; color: #F7F5F0; border: 1px solid var(--border-dark);
+    padding: 7px 8px; border-radius: 3px; font-size: 0.74rem; cursor: pointer; text-align: left;
+  }
+  .upsell-btn:hover { border-color: var(--gold); color: var(--gold); }
+  .review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 0 0 38px; }
+  .review-card {
+    background: var(--bg-card-dark); border: 1px solid var(--border-dark); border-radius: 4px; padding: 22px;
+  }
+  .review-card p { margin: 10px 0 12px; font-size: 0.9rem; color: #DDD7CB; font-style: italic; }
+  .review-author { font-size: 0.78rem; color: var(--gold); font-weight: 600; }
+  @media (max-width: 820px) { .review-grid { grid-template-columns: 1fr; } }
+  .drawer-foot { padding: 18px 20px; border-top: 1px solid var(--border-dark); background: #0E0E0D; }
+  .tot-row { display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 6px; color: var(--ink-light-muted); }
+  .tot-row.grand { font-size: 1.1rem; color: #FFF; font-weight: 700; margin: 10px 0 14px; }
+
+  /* Sticky Mobile Bottom Bar */
+  .mobile-sticky {
+    display: none;
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 55;
+    background: rgba(11,11,10,0.96); border-top: 1px solid var(--gold-muted);
+    padding: 10px 16px; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  @media (max-width: 768px) { .mobile-sticky { display: flex; } }
+</style>
 </head>
 <body>
 
-<header>
-  <div class="nav">
-    <div class="nav-side">
-      <div class="nav-links"><a href="our-story.html">Our Story</a></div>
-    </div>
-    <a href="index.html" class="brand">NizOlive<span class="uk-tag">UK</span></a>
-    <div class="nav-side right">
-      <div class="nav-links"><a href="shop.html">Shop Now</a></div>
-    </div>
-  </div>
-</header>
-
-<div class="hero" style="background-image:url('images/hero-terraced-hillside.jpg');">
-  <div class="hero-inner">
-    <h1>The Golden Mark of the Aegean</h1>
-    <p>Premium cold-pressed extra virgin olive oils rooted in Anatolian heritage.</p>
-  </div>
+<div class="announce-bar">
+  2025/26 Early Harvest (494 mg/kg Polyphenols &middot; 0.25% Acidity) &middot; Free UK Tracked 48 Delivery Over &pound;49 &middot; Or Free Click &amp; Collect at Longa Caf&eacute; Cardiff
 </div>
 
-<section>
-  <div class="section-inner split">
-    <div class="split-text">
-      <h2>Rooted in Anatolian Heritage.</h2>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#buybox">Shop Early Harvest</a>
+      <a href="#bundles">Bundles &amp; Pantry</a>
+      <a href="#early-vs-ripe">Early vs Ripe</a>
+      <a href="#awards">Awards &amp; ISO</a>
+      <a href="#longa-cafe">Longa Caf&eacute;</a>
+    </nav>
+    <a href="#" class="brand">NizOlive<span class="uk-tag">UK</span></a>
+    <div class="nav-actions">
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu" onclick="document.getElementById('mobile-nav').classList.toggle('open')">&#9776;</button>
+      <a href="#buybox" class="btn btn-gold nav-club-btn" style="padding:9px 16px;font-size:0.74rem;">Club &mdash; &pound;19.99/mo</a>
+      <button type="button" class="cart-trigger" onclick="openCart()">Bag <span id="cart-count" class="cart-badge">0</span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav-panel" aria-label="Mobile navigation">
+    <a href="#buybox" onclick="this.parentElement.classList.remove('open')">Shop Early Harvest</a>
+    <a href="#bundles" onclick="this.parentElement.classList.remove('open')">Bundles &amp; Pantry</a>
+    <a href="#early-vs-ripe" onclick="this.parentElement.classList.remove('open')">Early vs Ripe</a>
+    <a href="#awards" onclick="this.parentElement.classList.remove('open')">Awards &amp; ISO</a>
+    <a href="#longa-cafe" onclick="this.parentElement.classList.remove('open')">Longa Caf&eacute; Cardiff</a>
+  </nav>
+</header>
+
+<!-- SECTION 2: FLAGSHIP HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-pill">London IOOC Gold &middot; Japan JOOP Gold (&times;2) &middot; Poured Daily at Longa Caf&eacute; Cardiff</div>
+      <h1>Single-Estate Aegean Olive Oil. <span>Pressed Within 4 Hours.</span></h1>
+      <p class="hero-sub">Independently lab-tested (ISO/IEC 17025, Nov 2025) at <strong>494 mg/kg total polyphenols</strong>, <strong>0.25% acidity</strong>, and <strong>2.54 meq/kg peroxide</strong> &mdash; direct from our family&rsquo;s EU-protected Memecik groves in Ayd&inodot;n to Cardiff. From &pound;24.99 &mdash; or &pound;19.99/mo in The Golden Harvest Club.</p>
+      <div class="hero-ctas">
+        <a href="#buybox" class="btn btn-gold">Shop Early Harvest &mdash; &pound;24.99</a>
+        <a href="#bundles" class="btn btn-ghost">Curated Harvest Sets (Free UK Delivery)</a>
+      </div>
+      <div class="hero-trust">
+        <span><strong>&#10003;</strong> London &amp; Tokyo Gold Medals</span>
+        <span><strong>&#10003;</strong> ISO 9001 &middot; 22000 &middot; 14001</span>
+        <span><strong>&#10003;</strong> 30-Day First-Pour Promise</span>
+        <span><strong>&#10003;</strong> Free Cardiff Click &amp; Collect</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-bottle-wrap">
+        <img src="/images/lifestyle-1.jpg" alt="NizOlive Memecik Early Harvest Extra Virgin Olive Oil bottle — The Golden Mark of the Aegean">
+      </div>
+      <div class="hero-spec-card">
+        <div><strong>0.25%</strong><span>Lab-Tested Acidity</span></div>
+        <div><strong>494 mg/kg</strong><span>Polyphenols</span></div>
+        <div><strong>2.54</strong><span>Peroxide (meq/kg)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: AWARD, LAB & ISO PROOF BAR -->
+<section class="proof-bar" aria-label="Certifications and Awards">
+  <div class="container proof-grid">
+    <div class="proof-item"><strong>London IOOC Gold</strong><span>International Quality Award (Memecik)</span></div>
+    <div class="proof-item"><strong>Japan JOOP Gold (&times;2)</strong><span>Judged by Italian Chamber of Commerce</span></div>
+    <div class="proof-item"><strong>Olivinus Prestigio Oro</strong><span>&amp; World Champion Estate Honours</span></div>
+    <div class="proof-item"><strong>ISO 9001 &middot; 22000 &middot; 14001</strong><span>Food Safety, Quality &amp; Eco Certified</span></div>
+    <div class="proof-item"><strong>The Good Food Guide</strong><span>House Oil at Longa Caf&eacute; Cardiff</span></div>
+  </div>
+</section>
+
+<!-- SECTION 4: INTERACTIVE FLAGSHIP BUY BOX (WARM IVORY) -->
+<section id="buybox" class="section bg-ivory">
+  <div class="container buybox-grid">
+    <div>
+      <div class="stage-card">
+        <span class="stage-badge" id="stage-badge">2025/26 Early Harvest &middot; Batch #AYD-EH01</span>
+        <img id="stage-img" src="/images/bottle-500ml.png" alt="NizOlive Early Harvest 500ml">
+      </div>
+      <div class="thumb-row">
+        <button type="button" class="thumb-btn active" onclick="setStageImage('/images/bottle-500ml.png', this)"><img src="/images/bottle-500ml.png" alt="500ml bottle"></button>
+        <button type="button" class="thumb-btn" onclick="setStageImage('/images/lifestyle-1.jpg', this)"><img src="/images/lifestyle-1.jpg" alt="Lifestyle bottle"></button>
+        <button type="button" class="thumb-btn" onclick="setStageImage('/images/awards-wheel-bottle.jpg', this)"><img src="/images/awards-wheel-bottle.jpg" alt="Award medals"></button>
+        <button type="button" class="thumb-btn" onclick="setStageImage('/images/early-harvest-1l.png', this)"><img src="/images/early-harvest-1l.png" alt="1L Tin"></button>
+      </div>
+    </div>
+
+    <div class="buybox-panel">
+      <div class="batch-pill">&#9679; In Stock in Cardiff &middot; Pressed Oct/Nov (1 Harvest Per Year)</div>
+      <h2 class="buybox-title">Memecik Early Harvest Cold-Pressed EVOO</h2>
+      <div class="buybox-rating"><strong>London IOOC &amp; Japan JOOP Gold</strong> &middot; Poured daily at Longa Caf&eacute; Cardiff (The Good Food Guide)</div>
+
+      <span class="field-label">1. Choose Format</span>
+      <div class="size-pills" id="size-pills">
+        <button type="button" class="size-pill" data-sku="EH-250" data-size="250ml" data-price="13.99" data-sub="" data-save="" data-img="/images/bottle-250ml.png" onclick="selectSize(this)"><strong>250ml</strong><span>&pound;13.99</span></button>
+        <button type="button" class="size-pill active" data-sku="EH-500" data-size="500ml" data-price="24.99" data-sub="19.99" data-save="Save 20% (£5) · Free UK Delivery" data-img="/images/bottle-500ml.png" onclick="selectSize(this)"><strong>500ml</strong><span>&pound;24.99</span></button>
+        <button type="button" class="size-pill" data-sku="EH-1L" data-size="1L Tin" data-price="34.99" data-sub="29.99" data-save="Save £5 · Free UK Delivery" data-img="/images/early-harvest-1l.png" onclick="selectSize(this)"><strong>1L Tin</strong><span>&pound;34.99</span></button>
+        <button type="button" class="size-pill" data-sku="EH-2L" data-size="2L Tin" data-price="62.99" data-sub="" data-save="" data-img="/images/early-harvest-2l.png" onclick="selectSize(this)"><strong>2L Tin</strong><span>&pound;62.99</span></button>
+        <button type="button" class="size-pill" data-sku="EH-3L" data-size="3L Tin" data-price="88.99" data-sub="" data-save="" data-img="/images/early-harvest-3l.jpg" onclick="selectSize(this)"><strong>3L Tin</strong><span>&pound;88.99</span></button>
+      </div>
+      <div id="sub-avail-note" style="display:none;font-size:0.78rem;color:#5A554C;margin:-12px 0 16px;">Golden Harvest Club subscriptions are available on 500ml &amp; 1L formats.</div>
+
+      <span class="field-label">2. Purchase Option</span>
+      <div class="mode-cards" role="radiogroup" aria-label="Purchase option">
+        <div class="mode-card active" id="mode-sub" role="radio" aria-checked="true" tabindex="0" onclick="selectMode('sub')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMode('sub');}">
+          <div class="mode-head">
+            <div class="mode-left">
+              <span class="radio-dot"></span>
+              <div><strong>The Golden Harvest Club</strong><span class="mode-tag" id="sub-tag">Save 20% (&pound;5) &middot; Free UK Delivery</span></div>
+            </div>
+            <div class="mode-price">
+              <span class="was" id="sub-was">&pound;24.99</span>
+              <span class="now" id="sub-now">&pound;19.99</span><span id="sub-unit" style="font-size:0.78rem;color:#5A554C;">/mo</span>
+            </div>
+          </div>
+          <ul class="mode-perks">
+            <li><strong>Free UK Tracked 48 Delivery</strong> on every box (saves &pound;3.95/order)</li>
+            <li><strong>Priority Harvest Access:</strong> First allocation on every new autumn harvest</li>
+            <li><strong>Longa Caf&eacute; Cardiff Member Pass:</strong> Free warm bread &amp; NizOlive dipping bowl with any main</li>
+            <li><strong>Member Surprises:</strong> Complimentary Aegean gifts on your 3rd, 6th &amp; 12th deliveries</li>
+          </ul>
+          <select id="sub-freq" class="freq-select" onclick="event.stopPropagation()" onchange="updateModeUI()">
+            <option value="Monthly">Deliver every 30 days (Most popular)</option>
+            <option value="Bi-Monthly">Deliver every 60 days</option>
+          </select>
+          <div style="margin:8px 0 0 28px;font-size:0.74rem;color:#5A554C;">Auto-renews at your chosen interval. Renewal reminder emailed beforehand. 14-day cooling-off right; pause, skip, or cancel in 1 click anytime.</div>
+        </div>
+
+        <div class="mode-card" id="mode-once" role="radio" aria-checked="false" tabindex="0" onclick="selectMode('once')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMode('once');}">
+          <div class="mode-head">
+            <div class="mode-left">
+              <span class="radio-dot"></span>
+              <div><strong>One-Time Purchase</strong></div>
+            </div>
+            <div class="mode-price"><span class="now" id="once-now">&pound;24.99</span></div>
+          </div>
+          <div style="margin:6px 0 0 28px;font-size:0.8rem;color:#5A554C;">&pound;3.95 Royal Mail Tracked 48 (Free over &pound;49) &middot; Free Click &amp; Collect at Longa Caf&eacute;</div>
+        </div>
+      </div>
+
+      <button type="button" id="buybox-cta" class="btn btn-dark btn-full" onclick="addBuyBoxToCart()">Join Golden Harvest Club &mdash; &pound;19.99/mo</button>
+
+      <div class="buybox-micro">
+        <span>&#128274; Apple Pay, Google Pay &amp; Stripe</span>
+        <span>&#128666; Royal Mail Tracked 48 (Insured)</span>
+        <span>&#128737; 30-Day First-Pour Promise</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5: LAUDEMIO VS SUPERMARKET COMPARISON (OBSIDIAN) -->
+<section class="section bg-obsidian">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Direct Family Grove Pricing</span>
+      <h2 class="section-title">Estate-Grade Quality. Without the Department-Store Markup.</h2>
       <div class="rule"></div>
-      <p>NizOlive is a premium olive oil producer that specializes in cold-pressed extra virgin oils made from the EU-protected Memecik variety. We offer high-quality, low-acidity &lsquo;liquid gold&rsquo; designed to elevate culinary experiences through a focus on purity, craftsmanship, and tradition.</p>
-      <p>Bridging ancient tradition and modern quality standards, our approach guarantees a product of uncompromised excellence for discerning culinary enthusiasts.</p>
-      <a href="our-story.html" class="btn">Our Story</a>
+      <p class="section-sub">Most supermarket olive oils are 12&ndash;18 month old multi-country blends. Luxury European estates charge &pound;39&ndash;&pound;45+ after importers and department-store markups. NizOlive ships direct from our family&rsquo;s Ayd&inodot;n groves to Cardiff.</p>
     </div>
-    <div class="split-img">
-      <img src="images/lifestyle-1.jpg" alt="NizOlive bottle on a book, The Golden Mark of the Aegean">
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>What Matters</th>
+            <th class="col-niz">NizOlive UK (Direct)</th>
+            <th>Luxury Italian Estate Oils (500ml)</th>
+            <th>Supermarket &ldquo;EVOO&rdquo;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>500ml UK Price</strong></td>
+            <td class="col-niz"><span class="tick">&#10003;</span><strong>&pound;24.99</strong> (&pound;19.99 Club)</td>
+            <td>&pound;39.00 &ndash; &pound;45.00</td>
+            <td>&pound;7.00 &ndash; &pound;11.00</td>
+          </tr>
+          <tr>
+            <td><strong>Harvest &amp; Freshness</strong></td>
+            <td class="col-niz"><span class="tick">&#10003;</span>Single-Estate Early Harvest (Oct/Nov)</td>
+            <td>Single-Estate Early Harvest</td>
+            <td><span class="cross">&#10005;</span>Late harvest / blended up to 18mo old</td>
+          </tr>
+          <tr>
+            <td><strong>Acidity &amp; Polyphenols</strong></td>
+            <td class="col-niz"><span class="tick">&#10003;</span>0.25% Acidity &middot; 494 mg/kg Polyphenols &middot; 2.54 Peroxide (ISO/IEC 17025)</td>
+            <td>0.2&ndash;0.3% Acidity &middot; High Polyphenol</td>
+            <td><span class="cross">&#10005;</span>Up to 0.8% limit (flat, greasy finish)</td>
+          </tr>
+          <tr>
+            <td><strong>International Proof</strong></td>
+            <td class="col-niz"><span class="tick">&#10003;</span>London IOOC Gold &middot; Japan JOOP Gold (&times;2) &middot; Olivinus</td>
+            <td>Estate / Regional Seal</td>
+            <td><span class="cross">&#10005;</span>None</td>
+          </tr>
+          <tr>
+            <td><strong>Protected Origin &amp; Safety</strong></td>
+            <td class="col-niz"><span class="tick">&#10003;</span>EU-GI Memecik &middot; ISO 9001 / 22000 / 14001</td>
+            <td>Estate Mill</td>
+            <td><span class="cross">&#10005;</span>&ldquo;EU &amp; Non-EU Olive Blend&rdquo;</td>
+          </tr>
+          <tr>
+            <td><strong>Taste Promise</strong></td>
+            <td class="col-niz"><span class="tick">&#10003;</span>30-Day First-Pour Promise</td>
+            <td>No taste guarantee</td>
+            <td>No taste guarantee</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="section-inner" style="text-align:center;">
-    <h2>Discover the Collection.</h2>
-    <div class="rule" style="margin-left:auto;margin-right:auto;"></div>
-    <div class="grid" style="margin-top:32px;text-align:left;">
-
-      <div class="card">
-        <span class="badge">Early Harvest</span>
-        <img src="images/bottle-250ml.png" alt="Memecik Early Harvest Cold Pressed Olive Oil, 250ml">
-        <div class="card-body">
-          <h3>Memecik Early Harvest Cold Pressed Olive Oil 250 ML</h3>
-          <div class="card-price">&pound;11.99</div>
-          <div class="card-stock">Out of Stock</div>
-        </div>
-      </div>
-
-      <div class="card">
-        <span class="badge">New Harvest</span>
-        <img src="images/bottle-500ml.png" alt="Memecik New Harvest Cold Pressed Olive Oil, 500ml">
-        <div class="card-body">
-          <h3>Memecik New Harvest Cold Pressed Olive Oil 500 ML</h3>
-          <div class="card-price">&pound;19.99</div>
-          <div class="card-stock">Out of Stock</div>
-        </div>
-      </div>
-
-      <div class="card">
-        <span class="badge">Early Harvest</span>
-        <img src="images/bottle-500ml.png" alt="Memecik Early Harvest Cold Pressed Olive Oil, 500ml">
-        <div class="card-body">
-          <h3>Memecik Early Harvest Cold Pressed Olive Oil 500 ML</h3>
-          <div class="card-price">&pound;19.99</div>
-          <div class="card-stock">Out of Stock</div>
-        </div>
-      </div>
-
-    </div>
-    <div class="btn-row" style="justify-content:center;margin-top:36px;">
-      <a href="shop.html" class="btn">Shop All</a>
-      <a href="subscribe.html" class="btn">Subscribe</a>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="section-inner split reverse">
-    <div class="split-text">
-      <h2>Join Our Family.</h2>
+<!-- SECTION 6: EARLY VS RIPE HARVEST PICKER (CHARCOAL) -->
+<section id="early-vs-ripe" class="section bg-charcoal">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Zero Guesswork in the Kitchen</span>
+      <h2 class="section-title">Finish with Early. Cook with Ripe.</h2>
       <div class="rule"></div>
-      <p>Olive oil has always been about people. The farmers who nurture the trees. The families who gather around the table. The recipes passed from one generation to the next.</p>
-      <p>Become part of the NizOlive family and receive exceptional extra virgin olive oil delivered to your door, alongside stories from the groves, seasonal recipes, and exclusive member benefits.</p>
-      <p>A little taste of the Mediterranean, whenever you need it.</p>
-      <a href="subscribe.html" class="btn">View Subscription</a>
+      <p class="section-sub">Great kitchens keep two oils on the counter &mdash; a vibrant, peppery Early Harvest for drizzling raw, and a smooth, golden Ripe Harvest for roasting and daily cooking.</p>
     </div>
-    <div class="split-img">
-      <img src="images/lifestyle-stone-branch.jpg" alt="NizOlive bottle styled with olive branch and stone">
+
+    <div class="harvest-grid">
+      <div class="harvest-card featured">
+        <div class="harvest-top">
+          <div>
+            <span class="eyebrow" style="margin-bottom:4px;">Drizzle, Dip &amp; Daily Ritual</span>
+            <h3 style="font-size:1.65rem;">Early Harvest Memecik</h3>
+          </div>
+          <div class="harvest-img-mat"><img src="/images/bottle-500ml.png" alt="Early Harvest 500ml"></div>
+        </div>
+        <p style="margin:0;color:var(--ink-light-muted);font-size:0.9rem;">Hand-picked green in October/November. Emerald-green colour, aroma of crushed tomato leaf and green grass, and the unmistakable peppery throat finish that signals high polyphenols.</p>
+        <div>
+          <div class="meter"><div class="meter-label"><span>Polyphenols &amp; Peppery Kick</span><span>Maximum</span></div><div class="meter-track"><div class="meter-fill" style="width:95%;"></div></div></div>
+          <div class="meter"><div class="meter-label"><span>Green Fruitiness</span><span>Intense</span></div><div class="meter-track"><div class="meter-fill" style="width:92%;"></div></div></div>
+        </div>
+        <p style="margin:0;font-size:0.84rem;color:#DDD;"><strong>Best for:</strong> Warm sourdough, burrata, tomatoes, grilled sea bass, mezze, or a daily morning spoonful.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+          <button type="button" class="btn btn-gold" onclick="addToCart('EH-500', 'Early Harvest 500ml', 24.99, 'One-Off')">Add 500ml &mdash; &pound;24.99</button>
+          <button type="button" class="btn btn-ghost" onclick="addToCart('EH-1L', 'Early Harvest 1L Tin', 34.99, 'One-Off')">Add 1L Tin &mdash; &pound;34.99</button>
+        </div>
+      </div>
+
+      <div class="harvest-card">
+        <div class="harvest-top">
+          <div>
+            <span class="eyebrow" style="margin-bottom:4px;">Roast, Saut&eacute; &amp; Everyday Cooking</span>
+            <h3 style="font-size:1.65rem;">Ripe Harvest Memecik</h3>
+          </div>
+          <div class="harvest-img-mat"><img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L Tin"></div>
+        </div>
+        <p style="margin:0;color:var(--ink-light-muted);font-size:0.9rem;">Harvested later in the season for silky golden balance, sweet almond notes, and gentle warmth. Same single-estate Ayd&inodot;n purity, priced for generous everyday pouring.</p>
+        <div>
+          <div class="meter"><div class="meter-label"><span>Smoothness &amp; Versatility</span><span>Silky</span></div><div class="meter-track"><div class="meter-fill" style="width:94%;"></div></div></div>
+          <div class="meter"><div class="meter-label"><span>High-Heat Cooking Stability</span><span>High</span></div><div class="meter-track"><div class="meter-fill" style="width:90%;"></div></div></div>
+        </div>
+        <p style="margin:0;font-size:0.84rem;color:#DDD;"><strong>Best for:</strong> Roasting vegetables, pan-searing, Mediterranean stews, olive oil cakes, and family cooking.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+          <button type="button" class="btn btn-gold" onclick="addToCart('RH-1L', 'Ripe Harvest 1L Tin', 22.99, 'One-Off')">Add 1L &mdash; &pound;22.99</button>
+          <button type="button" class="btn btn-ghost" onclick="addToCart('RH-2L', 'Ripe Harvest 2L Tin', 42.99, 'One-Off')">Add 2L &mdash; &pound;42.99</button>
+          <button type="button" class="btn btn-ghost" onclick="addToCart('RH-3L', 'Ripe Harvest 3L Tin', 58.99, 'One-Off')">Add 3L &mdash; &pound;58.99</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-toggle-box">
+      <button type="button" class="btn btn-ghost" onclick="document.getElementById('harvest-chart').classList.toggle('open')">Toggle Full Early vs. Ripe Harvest Guide</button>
+      <div id="harvest-chart" class="chart-drawer">
+        <img src="/images/early-vs-ripe-harvest-chart.png" alt="Early Harvest vs Ripe Harvest official comparison chart">
+      </div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="section-inner" style="text-align:center;">
-    <h2>The Golden Mark of the Aegean.</h2>
-    <div class="rule" style="margin-left:auto;margin-right:auto;"></div>
-    <p class="section-sub" style="margin-left:auto;margin-right:auto;">Not every olive oil earns its reputation. Ours has been judged by some of the world&rsquo;s most respected tasting panels. From Tokyo to London and Canada, NizOlive&rsquo;s Memecik olive oils have received international recognition for their balance, character and quality. The result is a bottle that carries the golden mark of the Aegean wherever it goes.</p>
-    <img class="awards-wheel-img" src="images/awards-wheel.webp" alt="Wheel of NizOlive award medals">
-    <div>
-      <a href="awards.html" class="btn">View Awards</a>
+<!-- SECTION 7: GRAND SLAM BUNDLES & AEGEAN PANTRY (WARM IVORY) -->
+<section id="bundles" class="section bg-ivory">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Curated Harvest Sets &middot; Free UK Delivery Included</span>
+      <h2 class="section-title">Harvest Sets &amp; Aegean Pantry</h2>
+      <div class="rule"></div>
+      <p class="section-sub">Every curated set below includes <strong>Free Insured Royal Mail Tracked 48 Delivery</strong> across the UK &mdash; or Free Same-Day Click &amp; Collect at Longa Caf&eacute; Cardiff.</p>
+    </div>
+
+    <div class="bundle-grid">
+      <div class="product-card highlight">
+        <span class="card-tag">Most Popular &middot; Free UK Delivery</span>
+        <div class="card-img-box">
+          <img src="/images/early-harvest-1l.png" alt="Early Harvest 1L">
+          <img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L">
+        </div>
+        <h3>The &ldquo;Cook &amp; Finish&rdquo; Kitchen Duo</h3>
+        <p class="desc">1L Early Harvest Tin (&pound;34.99) + 1L Ripe Harvest Tin (&pound;22.99) &mdash; everything you need to cook &amp; finish, with Free UK Delivery.</p>
+        <div class="price-line">
+          <span class="p-now">&pound;52.99</span>
+          <span class="p-was">Value &pound;57.98</span>
+          <span class="p-save">Save &pound;4.99</span>
+        </div>
+        <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-DUO', 'The Cook & Finish Kitchen Duo', 52.99, 'Bundle')">Add Set &mdash; &pound;52.99</button>
+      </div>
+
+      <div class="product-card">
+        <span class="card-tag">Foodie Discovery &middot; Free UK Delivery</span>
+        <div class="card-img-box">
+          <img src="/images/bottle-500ml.png" alt="500ml Bottle">
+          <img src="/images/dried-figs.png" alt="Dried Figs">
+        </div>
+        <h3>The &ldquo;Longa at Home&rdquo; Mezze Box</h3>
+        <p class="desc">500ml Early Harvest + Dried Figs in EVOO + Sun-Dried Tomatoes (420g) + Artisan Olive Oil Soap &mdash; with Free UK Delivery.</p>
+        <div class="price-line">
+          <span class="p-now">&pound;51.99</span>
+          <span class="p-was">Value &pound;56.96</span>
+          <span class="p-save">Free UK Delivery</span>
+        </div>
+        <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-LONGA', 'The Longa at Home Mezze Box', 51.99, 'Bundle')">Add Box &mdash; &pound;51.99</button>
+      </div>
+
+      <div class="product-card">
+        <span class="card-tag">Flagship Gift &middot; Free UK Delivery</span>
+        <div class="card-img-box">
+          <img src="/images/gift-box.png" alt="Gold Harvest Collection Gift Box">
+        </div>
+        <h3>Gold Harvest Collection</h3>
+        <p class="desc">2&times;500ml Early Harvest + Dried Figs + Sun-Dried Tomatoes + Olive Oil Soap in our rigid presentation box + <strong>Handwritten Gift Note</strong>.</p>
+        <div class="price-line">
+          <span class="p-now">&pound;74.99</span>
+          <span class="p-was">Value &pound;79.95</span>
+          <span class="p-save">Gift Ready</span>
+        </div>
+        <button type="button" class="btn btn-dark btn-full" onclick="addToCart('GFT-GOLD', 'Gold Harvest Collection (5-Item Gift Box)', 74.99, 'Gift Box')">Add Gift Box &mdash; &pound;74.99</button>
+      </div>
+
+      <div class="product-card">
+        <span class="card-tag">Best Value &middot; Free UK Delivery</span>
+        <div class="card-img-box">
+          <img src="/images/early-harvest-3l.jpg" alt="Early Harvest 3L Tin">
+          <img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L">
+        </div>
+        <h3>The 4L Estate Reserve</h3>
+        <p class="desc">3L Early Harvest Tin (&pound;88.99) + 1L Ripe Harvest Tin (&pound;22.99) &mdash; our best price per litre, with Free UK Delivery.</p>
+        <div class="price-line">
+          <span class="p-now">&pound;99.99</span>
+          <span class="p-was">Value &pound;111.98</span>
+          <span class="p-save">Save &pound;11.99</span>
+        </div>
+        <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-RES4L', 'The 4L Estate Reserve', 99.99, 'Bundle')">Add Reserve &mdash; &pound;99.99</button>
+      </div>
+    </div>
+
+    <h3 style="margin:42px 0 6px;font-size:1.55rem;color:var(--ink-dark);">Aegean Pantry Add-Ons</h3>
+    <p style="margin:0;font-size:0.9rem;color:var(--ink-dark-muted);">Pair our small-batch Aydın pantry jars or olive oil soap with any bottle to unlock Free UK Delivery at &pound;49.</p>
+    <div class="pantry-grid">
+      <div class="pantry-card">
+        <img src="/images/dried-figs.png" alt="Dried Figs in EVOO">
+        <h4>Dried Figs in EVOO</h4>
+        <div class="p-meta">Ayd&inodot;n figs steeped in cold-pressed EVOO</div>
+        <div class="p-val">&pound;15.99</div>
+        <button type="button" class="btn btn-ghost-dark btn-full" style="padding:9px 12px;font-size:0.74rem;" onclick="addToCart('PAN-FIGS', 'Dried Figs in EVOO', 15.99, 'Pantry')">Add &mdash; &pound;15.99</button>
+      </div>
+      <div class="pantry-card">
+        <img src="/images/sun-dried-tomatoes.png" alt="Sun-Dried Tomatoes 420g">
+        <h4>Sun-Dried Tomatoes 420g</h4>
+        <div class="p-meta">Aegean tomatoes cured in 100% EVOO</div>
+        <div class="p-val">&pound;10.99</div>
+        <button type="button" class="btn btn-ghost-dark btn-full" style="padding:9px 12px;font-size:0.74rem;" onclick="addToCart('PAN-TOM', 'Sun-Dried Tomatoes in EVOO 420g', 10.99, 'Pantry')">Add &mdash; &pound;10.99</button>
+      </div>
+      <div class="pantry-card">
+        <img src="/images/olive-oil-soap.png" alt="Olive Oil Soap">
+        <h4>Artisan Olive Oil Soap</h4>
+        <div class="p-meta">Traditional bar &middot; Basket add-on (incl. 20% VAT)</div>
+        <div class="p-val">&pound;4.99</div>
+        <div style="display:grid;gap:6px;width:100%;">
+          <button type="button" class="btn btn-ghost-dark btn-full" style="padding:8px 10px;font-size:0.72rem;" onclick="addToCart('PAN-SOAP', 'Artisan Olive Oil Soap (1 Bar)', 4.99, 'Add-On')">Add 1 &mdash; &pound;4.99</button>
+          <button type="button" class="btn btn-dark btn-full" style="padding:8px 10px;font-size:0.72rem;" onclick="addToCart('PAN-SOAP3', 'Artisan Olive Oil Soap (3-Pack)', 12.99, 'Add-On')">3-Pack &mdash; &pound;12.99</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="gift-strip">
+      <span><strong>&#127873; Gift Ready:</strong> Complimentary handwritten note &amp; prices hidden on gift slips</span>
+      <span><strong>&#128230; Zero-Breakage Packing:</strong> Air-column sleeves + double-walled boxes via Royal Mail Tracked 48</span>
+      <span><strong>&#128205; Local Option:</strong> Free Same-Day Click &amp; Collect at Longa Caf&eacute;, 180 Whitchurch Rd, Cardiff</span>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="footer-inner">
-    <div>
-      <div class="footer-logo">NizOlive</div>
+<!-- SECTION 8: GLOBAL AWARDS, PROVENANCE & ISO CERTIFICATIONS (OBSIDIAN) -->
+<section id="awards" class="section bg-obsidian">
+  <div class="container">
+    <div class="split-2">
+      <div>
+        <span class="eyebrow">Ayd&inodot;n, Turkey &rarr; Cardiff, UK</span>
+        <h2 class="section-title">Judged Against the World&rsquo;s Best. Certified to ISO Standards.</h2>
+        <div class="rule"></div>
+        <p style="color:var(--ink-light-muted);">Crafted from our family&rsquo;s multi-generational groves in Germencik, Ayd&inodot;n, NizOlive&rsquo;s UK collection is pressed from <strong>EU-protected Geographical Indication (GI) Memecik olives</strong> within hours of hand-picking. Across our Memecik and Tirilye estate harvests, independent tasting panels from London to Tokyo and Buenos Aires have awarded our oils Gold medals year after year.</p>
+        <div class="iso-row">
+          <div class="iso-badge"><strong>London IOOC Gold</strong><span>Memecik Quality Award</span></div>
+          <div class="iso-badge"><strong>ISO 22000:2018</strong><span>Food Safety (HACCP)</span></div>
+          <div class="iso-badge"><strong>ISO 9001:2015</strong><span>Quality Management</span></div>
+          <div class="iso-badge"><strong>ISO 14001:2015</strong><span>Environmental Care</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="/images/awards-wheel-bottle.jpg" alt="NizOlive bottle surrounded by international gold award medals" style="border-radius:4px;box-shadow:var(--shadow-luxury);">
+      </div>
     </div>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="our-story.html">Our Story</a>
-      <a href="shop.html">Shop All</a>
-      <a href="subscribe.html">Subscribe</a>
-      <a href="contact.html">Contact</a>
-      <a href="faqs.html">FAQs</a>
-      <a href="shipping-returns.html">Shipping &amp; Returns</a>
-      <a href="gift-card.html">Gift Cards</a>
-      <a href="refunds-returns.html">Privacy Policy</a>
+
+    <div class="cert-grid">
+      <div class="cert-card"><img src="/images/award-london-ioooc.webp" alt="London IOOC Gold Memecik"><span>London IOOC Gold (Memecik)</span></div>
+      <div class="cert-card"><img src="/images/award-japan-2023.webp" alt="Japan Olive Oil Prize 2023 Gold Memecik"><span>Japan JOOP 2023 Gold (Memecik)</span></div>
+      <div class="cert-card"><img src="/images/award-japan-2022.webp" alt="Japan Olive Oil Prize 2022 Gold Memecik"><span>Japan JOOP 2022 Gold (Memecik)</span></div>
+      <div class="cert-card"><img src="/images/award-cioo.webp" alt="Canada IOOC Gold Memecik"><span>Canada CIOOC Gold (Memecik)</span></div>
+      <div class="cert-card"><img src="/images/award-anatolian-2024.webp" alt="Anatolian IOOC 2024 Gold Memecik"><span>Anatolian 2024 Gold (Memecik)</span></div>
+      <div class="cert-card"><img src="/images/award-anatolian-2022.webp" alt="Anatolian IOOC 2022 Gold Memecik"><span>Anatolian 2022 Gold (Memecik)</span></div>
+      <div class="cert-card"><img src="/images/award-olivinus-2023.webp" alt="Olivinus 2023 Prestigio Oro Memecik"><span>Olivinus 2023 Gold (Memecik)</span></div>
+      <div class="cert-card"><img src="/images/award-evo-2023.webp" alt="EVO IOOC 2023 Memecik"><span>EVO Italy 2023 Silver (Memecik)</span></div>
+      <div class="cert-card"><img src="/images/award-olivinus-campeon.webp" alt="Olivinus World Champion Estate Tirilye 2022"><span>Olivinus Champion (Estate Tirilye &rsquo;22)</span></div>
+      <div class="cert-card"><img src="/images/award-olivinus-oro.webp" alt="Olivinus Grand Prestige Gold Estate Tirilye 2022"><span>Olivinus Grand Gold (Estate Tirilye &rsquo;22)</span></div>
+      <div class="cert-card"><img src="/images/award-olivinus-top20.webp" alt="Olivinus World Top 20 Estate Tirilye 2022"><span>Olivinus Top 20 (Estate Tirilye &rsquo;22)</span></div>
+      <div class="cert-card"><img src="/images/award-evo-2022.webp" alt="EVO IOOC 2022 Estate Tirilye"><span>EVO Italy 2022 (Estate Tirilye)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 9: LONGA CAFÉ CARDIFF (WARM IVORY) -->
+<section id="longa-cafe" class="section bg-ivory">
+  <div class="container split-2">
+    <div class="cafe-img-wrap">
+      <img src="/images/awards-table.png" alt="Turkish breakfast and olive oil spread served at Longa Café Cardiff">
+      <div class="cafe-badge">The Good Food Guide &middot; 180 Whitchurch Rd, Cardiff</div>
     </div>
     <div>
-      <div style="margin-bottom:8px;">Join Our Newsletter</div>
-      <form class="newsletter-form" onsubmit="return false;">
-        <input type="email" placeholder="e.g., name@example.com" required>
-        <button class="btn" type="submit">Join</button>
+      <span class="eyebrow">Taste It Before You Commit</span>
+      <h2 class="section-title">Poured Daily at Longa Caf&eacute;, Cardiff.</h2>
+      <div class="rule"></div>
+      <p style="color:var(--ink-dark-muted);">Unlike faceless online olive oil brands, NizOlive has a real home in Cardiff. We pour our Memecik Early Harvest daily over warm simit, menemen, and mezze at our family&rsquo;s café, <strong>Longa Caf&eacute;</strong> (featured in <em>The Good Food Guide</em>).</p>
+      <div class="perk-list">
+        <div class="perk-box">
+          <strong>Free Same-Day Click &amp; Collect (&pound;0 Shipping)</strong>
+          <p>Order online and pick up your bottles from the NizOlive shelf at 180 Whitchurch Road, CF14 3NB &mdash; plus enjoy 10% off a speciality coffee while you&rsquo;re there.</p>
+        </div>
+        <div class="perk-box">
+          <strong>Golden Harvest Club Member Pass</strong>
+          <p>Active subscribers show their digital Club Pass at Longa Caf&eacute; for a complimentary warm artisan bread &amp; Early Harvest dipping bowl with any breakfast or lunch main.</p>
+        </div>
+        <div class="perk-box">
+          <strong>Dine at Longa, Save at Home (Code: LONGA5)</strong>
+          <p>Scan the tasting card on your table at Longa Caf&eacute; to receive &pound;5 off your first &pound;35+ online order &mdash; or take a bottle home from the counter.</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-dark" onclick="setFulfilment('collect'); openCart();">Select Click &amp; Collect</button>
+        <a href="https://www.longacafe.co.uk/" target="_blank" rel="noopener" class="btn btn-ghost-dark">Visit longacafe.co.uk &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 10: 30-DAY TASTE GUARANTEE + LEAD MAGNET (CHARCOAL) -->
+<section class="section bg-charcoal">
+  <div class="container">
+    <div class="guarantee-box" style="margin-top:0;">
+      <span class="eyebrow">Our First-Pour Promise</span>
+      <h2 class="section-title">The 30-Day Taste Guarantee.</h2>
+      <p style="color:#DDD7CB;max-width:60ch;margin:12px auto 0;">Try your first bottle on warm bread. If NizOlive isn&rsquo;t the freshest, most vibrant olive oil in your kitchen, email <strong>hello@nizolive.co.uk</strong> within 30 days for a full refund or a complimentary swap to our smoother Ripe Harvest. No need to return the open bottle.</p>
+    </div>
+
+    <div class="lead-magnet-box">
+      <div>
+        <span class="eyebrow">Harvest Journal &amp; &pound;5 Welcome Credit</span>
+        <h3 style="font-size:1.85rem;margin-bottom:10px;">How to Taste Extra Virgin Olive Oil Like a Judge.</h3>
+        <p style="color:var(--ink-light-muted);margin:0;">Join the NizOlive Harvest List for our <strong>1-Page Olive Oil Tasting Guide</strong> (harvest dates, aroma notes, and the warm-cup test) plus <strong>&pound;5 off your first &pound;35+ order</strong>.</p>
+      </div>
+      <form class="lead-form" onsubmit="submitLead(event)">
+        <input id="lead-name" type="text" placeholder="First name" required>
+        <input id="lead-email" type="email" placeholder="Email address" required>
+        <label class="gdpr-row">
+          <input id="lead-optin" type="checkbox" required>
+          <span>I&rsquo;d like to join the NizOlive Harvest List and receive the Tasting Guide &amp; &pound;5 welcome credit. View our <a href="/privacy-policy.html" style="color:var(--gold);text-decoration:underline;">Privacy Policy</a>. Unsubscribe in 1 click anytime.</span>
+        </label>
+        <button type="submit" class="btn btn-gold btn-full">Join Harvest List &amp; Claim &pound;5 Off</button>
+        <div id="lead-msg" style="display:none;color:var(--gold);font-size:0.84rem;text-align:center;">&#10003; Welcome to the NizOlive Harvest List &mdash; use code <strong>HARVEST5</strong> for &pound;5 off your first &pound;35+ order.</div>
       </form>
-      <div class="footer-contact"><a href="mailto:hello@nizolive.co.uk">hello@nizolive.co.uk</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 11: CONVERSION FAQ ACCORDION (OBSIDIAN) -->
+<section class="section bg-obsidian">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Questions Answered</span>
+      <h2 class="section-title">Everything You Want to Know.</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>What are your verified lab results (polyphenols, acidity &amp; peroxide)?</summary>
+        <p>Our Nov 2025 Early Harvest was independently tested by the TÜRKAK-accredited Ayd&inodot;n Commodity Exchange Food Control Laboratory (<strong>ISO/IEC 17025</strong>) at <strong>494 mg/kg total polyphenols</strong> (nearly 2&times; the 250 mg/kg EU/GB high-polyphenol benchmark), <strong>0.25% free fatty acidity</strong> (over 3&times; stricter than the 0.80% legal EVOO ceiling), and a <strong>2.54 meq O&#8322;/kg peroxide value</strong> (nearly 8&times; fresher than the 20.0 limit) &mdash; following 450 mg/kg and 0.26% acidity on our Nov 2024 harvest.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Why is Ayd&inodot;n Memecik olive oil considered among the world&rsquo;s finest?</summary>
+        <p>Memecik is Turkey&rsquo;s only olive variety protected by EU Geographical Indication (GI) status and is prized for its naturally high polyphenols and vibrant green aroma. In blind international tastings, NizOlive Memecik has earned <strong>London IOOC Gold</strong>, <strong>Japan JOOP Gold (&times;2, judged by the Italian Chamber of Commerce in Japan)</strong>, <strong>Canada CIOOC Gold</strong>, and <strong>Olivinus Prestigio Oro</strong>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How does the Golden Harvest Club subscription work? Can I cancel anytime?</summary>
+        <p>Choose 500ml (&pound;19.99/mo &mdash; save 20%) or 1L Tin (&pound;29.99/mo or bi-monthly) with Free UK Delivery, priority harvest access, and your Longa Caf&eacute; Cardiff Member Pass. Pause, skip, swap, or cancel in 1 click anytime &mdash; zero lock-in.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do you ship glass bottles safely across the UK?</summary>
+        <p>Every glass bottle is sealed inside an inflatable air-column protective sleeve with absorbent wrap and a rigid double-walled box, sent via <strong>Royal Mail Tracked 48</strong> (insured up to &pound;75). Delivery is &pound;3.95 under &pound;49, <strong>Free at &pound;49+</strong>, or <strong>Free Same-Day Click &amp; Collect</strong> at Longa Caf&eacute; Cardiff.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I cook with Extra Virgin Olive Oil?</summary>
+        <p>Yes. High-polyphenol, low-acidity EVOO has excellent heat stability. We recommend cooking and roasting with our smoother <strong>Ripe Harvest</strong> (&pound;22.99/1L) and saving our intense <strong>Early Harvest</strong> for raw finishing, dipping, and salads.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How should I store my bottle for maximum freshness?</summary>
+        <p>Keep your UV-blocking black glass bottle or tin in a cool, dark cupboard away from the hob, keep the cap sealed tightly, and enjoy within 3 months of opening for peak aroma and peppery kick.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand" style="margin-bottom:10px;">NizOlive<span class="uk-tag">UK</span></div>
+      <p style="margin:0 0 10px;">Single-estate Turkish Memecik Extra Virgin Olive Oil from Germencik, Ayd&inodot;n. UK home &amp; Click &amp; Collect at Longa Caf&eacute;, 180 Whitchurch Rd, Cardiff CF14 3NB.</p>
+      <div><a href="mailto:hello@nizolive.co.uk" style="color:var(--gold);">hello@nizolive.co.uk</a></div>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#buybox">Early Harvest EVOO</a></li>
+        <li><a href="#early-vs-ripe">Ripe Harvest EVOO</a></li>
+        <li><a href="#bundles">Bundles &amp; Gift Boxes</a></li>
+        <li><a href="#buybox">Golden Harvest Club</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Trust &amp; Legal</h4>
+      <ul>
+        <li><a href="#awards">International Awards &amp; ISO</a></li>
+        <li><a href="#longa-cafe">Longa Caf&eacute; Cardiff</a></li>
+        <li><a href="/shipping-returns.html">Shipping &amp; 30-Day Returns</a></li>
+        <li><a href="/privacy-policy.html">Privacy Policy &amp; Terms</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Follow Our Harvest</h4>
+      <p style="margin:0 0 10px;">Instagram: <strong style="color:#FFF;">@nizolivetr</strong> &amp; <strong style="color:#FFF;">@longacafe</strong></p>
+      <p style="margin:0;font-size:0.76rem;">&copy; 2026 NizOlive UK &middot; MASCAN HOLDINGS LIMITED trading as NizOlive UK (Reg. No. 17558779, Registered in England and Wales), 180 Whitchurch Road, Cardiff CF14 3NB.</p>
     </div>
   </div>
 </footer>
 
+<!-- STICKY MOBILE CTA -->
+<div class="mobile-sticky">
+  <div>
+    <div style="font-size:0.78rem;color:var(--gold);font-weight:700;text-transform:uppercase;">Early Harvest 500ml</div>
+    <div style="font-size:0.9rem;"><strong>&pound;19.99/mo</strong> <span style="color:var(--ink-light-muted);font-size:0.78rem;">or &pound;24.99 once</span></div>
+  </div>
+  <a href="#buybox" class="btn btn-gold" style="padding:10px 18px;font-size:0.76rem;">Order Now &rarr;</a>
+</div>
+
+<!-- INTERACTIVE SLIDE-OUT CART DRAWER -->
+<div id="drawer-backdrop" class="drawer-backdrop" onclick="closeCart()"></div>
+<aside id="cart-drawer" class="cart-drawer" aria-label="Shopping Bag">
+  <div class="drawer-head">
+    <strong style="font-size:1rem;letter-spacing:0.06em;text-transform:uppercase;">Your NizOlive Bag</strong>
+    <button type="button" aria-label="Close shopping bag" onclick="closeCart()" style="background:none;border:none;color:#FFF;font-size:1.4rem;cursor:pointer;">&times;</button>
+  </div>
+  <div class="drawer-ship-bar">
+    <div id="ship-text">Add <strong>&pound;49.00</strong> for Free Insured Royal Mail Tracked 48 Delivery</div>
+    <div class="ship-track"><div id="ship-fill" class="ship-fill"></div></div>
+  </div>
+  <div class="drawer-fulfil">
+    <button type="button" id="fulfil-ship" class="fulfil-btn active" onclick="setFulfilment('ship')">UK Tracked 48 (&pound;3.95)</button>
+    <button type="button" id="fulfil-collect" class="fulfil-btn" onclick="setFulfilment('collect')">Longa Caf&eacute; Collect (FREE)</button>
+  </div>
+  <div id="drawer-items" class="drawer-items">
+    <p style="color:var(--ink-light-muted);font-size:0.88rem;text-align:center;margin-top:32px;">Your bag is empty. Try adding the 500ml Golden Harvest Club or Cook &amp; Finish Duo!</p>
+  </div>
+  <div id="drawer-upsell" class="drawer-upsell">
+    <div style="font-size:0.76rem;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Unlock Free Delivery &mdash; Quick Add:</div>
+    <div class="upsell-row">
+      <button type="button" class="upsell-btn" onclick="addToCart('PAN-SOAP', 'Artisan Olive Oil Soap (1 Bar)', 4.99, 'Add-On')">+ Olive Oil Soap (&pound;4.99)</button>
+      <button type="button" class="upsell-btn" onclick="addToCart('PAN-TOM', 'Sun-Dried Tomatoes in EVOO 420g', 10.99, 'Pantry')">+ Tomatoes 420g (&pound;10.99)</button>
+      <button type="button" class="upsell-btn" onclick="addToCart('PAN-FIGS', 'Dried Figs in EVOO', 15.99, 'Pantry')">+ Dried Figs (&pound;15.99)</button>
+      <button type="button" class="upsell-btn" onclick="addToCart('RH-1L', 'Ripe Harvest 1L Tin', 22.99, 'One-Off')">+ Ripe Harvest 1L (&pound;22.99)</button>
+    </div>
+  </div>
+  <div class="drawer-foot">
+    <div class="tot-row"><span>Subtotal</span><span id="tot-sub">&pound;0.00</span></div>
+    <div class="tot-row"><span>Delivery</span><span id="tot-ship">&pound;0.00</span></div>
+    <div class="tot-row grand"><span>Total</span><span id="tot-grand">&pound;0.00</span></div>
+    <button type="button" class="btn btn-gold btn-full" onclick="openStripeModal()">Proceed to Secure Checkout</button>
+  </div>
+</aside>
+
+<!-- SIMULATED STRIPE CHECKOUT MODAL -->
+<div id="stripe-modal" class="modal-overlay" onclick="if(event.target===this) closeStripeModal()">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <span class="eyebrow" style="margin:0;">Secure Checkout &middot; Stripe UK</span>
+      <button type="button" aria-label="Close checkout" onclick="closeStripeModal()" style="background:none;border:none;color:#FFF;font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <h3>Delivery &amp; Payment Details</h3>
+    <p id="stripe-summary" style="font-size:0.86rem;color:var(--ink-light-muted);margin:0 0 16px;"></p>
+    <form onsubmit="submitSimulatedOrder(event)">
+      <div class="modal-field"><label>Customer Full Name</label><input id="co-name" type="text" value="Sarah Evans" required></div>
+      <div class="modal-field"><label>Email (for Tracking / Pickup Alert)</label><input id="co-email" type="email" value="sarah.evans@example.co.uk" required></div>
+      <div class="modal-field" id="co-addr-wrap"><label>UK Delivery Address</label><input id="co-addr" type="text" value="42 Cathedral Road, Pontcanna, Cardiff, CF11 9LL" required></div>
+      <div class="modal-field"><label>Complimentary Handwritten Gift Note (Optional)</label><input id="co-gift" type="text" placeholder="e.g. Happy Anniversary! Enjoy every drop."></div>
+      <div style="background:#0E0E0C;border:1px solid var(--border-dark);padding:10px 12px;border-radius:4px;font-size:0.8rem;color:var(--ink-light-muted);margin-bottom:16px;">
+        &#128274; Test Card: <strong style="color:#FFF;">Visa &bull;&bull;&bull;&bull; 4242</strong> (Apple Pay / Google Pay enabled in live Stripe Checkout)
+      </div>
+      <button type="submit" id="stripe-pay-btn" class="btn btn-gold btn-full">Pay Now &amp; Route to Longa Caf&eacute;</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+    ? ''
+    : 'https://br-young-term-bht9xpse-api.compute.c-10.eu-central-1.aws.neon.tech';
+  let selectedSize = { sku: 'EH-500', size: '500ml', price: 24.99, sub: 19.99, save: 'Save 20% (£5) · Free UK Delivery', img: '/images/bottle-500ml.png' };
+  let purchaseMode = 'sub';
+  let fulfilmentMode = 'ship';
+  let cart = [];
+
+  function esc(str) {
+    return String(str || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function setStageImage(src, btn) {
+    document.getElementById('stage-img').src = src;
+    document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+  }
+
+  function selectSize(btn) {
+    document.querySelectorAll('.size-pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const subVal = btn.dataset.sub ? parseFloat(btn.dataset.sub) : null;
+    selectedSize = {
+      sku: btn.dataset.sku,
+      size: btn.dataset.size,
+      price: parseFloat(btn.dataset.price),
+      sub: subVal,
+      save: btn.dataset.save || '',
+      img: btn.dataset.img
+    };
+    const stageImg = document.getElementById('stage-img');
+    stageImg.src = selectedSize.img;
+    stageImg.alt = `NizOlive Early Harvest ${selectedSize.size}`;
+    document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('once-now').textContent = '£' + selectedSize.price.toFixed(2);
+
+    const subCard = document.getElementById('mode-sub');
+    const subNote = document.getElementById('sub-avail-note');
+    if (selectedSize.sub) {
+      subCard.style.display = 'block';
+      subNote.style.display = 'none';
+      document.getElementById('sub-was').textContent = '£' + selectedSize.price.toFixed(2);
+      document.getElementById('sub-now').textContent = '£' + selectedSize.sub.toFixed(2);
+      document.getElementById('sub-tag').textContent = selectedSize.save;
+    } else {
+      subCard.style.display = 'none';
+      subNote.style.display = 'block';
+      purchaseMode = 'once';
+    }
+    updateModeUI();
+  }
+
+  function selectMode(mode) {
+    if (mode === 'sub' && !selectedSize.sub) return;
+    purchaseMode = mode;
+    updateModeUI();
+  }
+
+  function updateModeUI() {
+    const isSub = purchaseMode === 'sub' && selectedSize.sub;
+    const freq = document.getElementById('sub-freq').value;
+    const unit = freq === 'Bi-Monthly' ? '/60d' : '/mo';
+    document.getElementById('sub-unit').textContent = unit;
+    document.getElementById('mode-sub').classList.toggle('active', Boolean(isSub));
+    document.getElementById('mode-sub').setAttribute('aria-checked', Boolean(isSub) ? 'true' : 'false');
+    document.getElementById('mode-once').classList.toggle('active', !isSub);
+    document.getElementById('mode-once').setAttribute('aria-checked', !isSub ? 'true' : 'false');
+    const cta = document.getElementById('buybox-cta');
+    if (isSub) {
+      cta.textContent = `Join Golden Harvest Club — £${selectedSize.sub.toFixed(2)}${unit}`;
+    } else {
+      cta.textContent = `Add ${selectedSize.size} to Bag — £${selectedSize.price.toFixed(2)}`;
+    }
+  }
+
+  function addBuyBoxToCart() {
+    if (purchaseMode === 'sub' && selectedSize.sub) {
+      const freq = document.getElementById('sub-freq').value;
+      addToCart(selectedSize.sku, `Early Harvest ${selectedSize.size} (Golden Harvest Club — ${freq})`, selectedSize.sub, 'Subscription · Free UK Delivery', true, freq);
+    } else {
+      addToCart(selectedSize.sku, `Early Harvest ${selectedSize.size}`, selectedSize.price, 'One-Off', false, null);
+    }
+  }
+
+  function addToCart(sku, name, price, meta, isSubscription = false, intervalLabel = null) {
+    const key = `${sku}::${isSubscription ? intervalLabel : 'once'}`;
+    const existing = cart.find(i => i.key === key);
+    if (existing) existing.qty += 1;
+    else cart.push({ key, sku, name, price, meta, isSubscription, intervalLabel, freeShip: isSubscription, qty: 1 });
+    renderCart();
+    openCart();
+  }
+
+  function changeQty(idx, delta) {
+    cart[idx].qty += delta;
+    if (cart[idx].qty <= 0) cart.splice(idx, 1);
+    renderCart();
+  }
+
+  function setFulfilment(mode) {
+    fulfilmentMode = mode;
+    document.getElementById('fulfil-ship').classList.toggle('active', mode === 'ship');
+    document.getElementById('fulfil-collect').classList.toggle('active', mode === 'collect');
+    renderCart();
+  }
+
+  function renderCart() {
+    const count = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById('cart-count').textContent = count;
+    const container = document.getElementById('drawer-items');
+    if (cart.length === 0) {
+      container.innerHTML = '<p style="color:var(--ink-light-muted);font-size:0.88rem;text-align:center;margin-top:32px;">Your bag is empty.</p>';
+    } else {
+      container.innerHTML = cart.map((item, idx) => `
+        <div class="cart-item">
+          <div>
+            <h5>${esc(item.name)}</h5>
+            <span>${esc(item.meta)} &middot; &pound;${item.price.toFixed(2)}</span>
+          </div>
+          <div class="qty-ctrl">
+            <button type="button" onclick="changeQty(${idx}, -1)">&minus;</button>
+            <span>${item.qty}</span>
+            <button type="button" onclick="changeQty(${idx}, 1)">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+    const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+    const hasSubFree = cart.some(i => i.freeShip);
+    const qualifiesFree = subtotal >= 49 || hasSubFree || fulfilmentMode === 'collect';
+    const shipping = cart.length === 0 ? 0 : (qualifiesFree ? 0 : 3.95);
+
+    document.getElementById('fulfil-ship').textContent = (subtotal >= 49 || hasSubFree) ? 'UK Tracked 48 (FREE)' : 'UK Tracked 48 (£3.95)';
+    document.getElementById('drawer-upsell').classList.toggle('show', cart.length > 0 && !qualifiesFree && fulfilmentMode === 'ship');
+
+    const pct = Math.min(100, (subtotal / 49) * 100);
+    document.getElementById('ship-fill').style.width = (qualifiesFree && cart.length > 0 ? 100 : pct) + '%';
+    if (fulfilmentMode === 'collect') {
+      document.getElementById('ship-text').innerHTML = '&#10003; <strong>Free Same-Day Click &amp; Collect</strong> at Longa Caf&eacute;, 180 Whitchurch Rd, Cardiff';
+    } else if (qualifiesFree && cart.length > 0) {
+      document.getElementById('ship-text').innerHTML = '&#10003; You&rsquo;ve unlocked <strong>Free Insured Royal Mail Tracked 48 Delivery!</strong>';
+    } else {
+      const rem = Math.max(0, 49 - subtotal).toFixed(2);
+      document.getElementById('ship-text').innerHTML = `Add <strong>&pound;${rem}</strong> more for Free UK Tracked 48 Delivery (or choose Free Click &amp; Collect)`;
+    }
+
+    document.getElementById('tot-sub').textContent = '£' + subtotal.toFixed(2);
+    document.getElementById('tot-ship').textContent = cart.length === 0 ? '—' : (shipping === 0 ? 'FREE' : '£' + shipping.toFixed(2));
+    document.getElementById('tot-grand').textContent = '£' + (subtotal + shipping).toFixed(2);
+  }
+
+  function openCart() {
+    document.getElementById('cart-drawer').classList.add('open');
+    document.getElementById('drawer-backdrop').classList.add('open');
+  }
+  function closeCart() {
+    document.getElementById('cart-drawer').classList.remove('open');
+    document.getElementById('drawer-backdrop').classList.remove('open');
+  }
+
+  function openStripeModal() {
+    if (cart.length === 0) return;
+    closeCart();
+    const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+    const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+    const hasSubFree = cart.some(i => i.freeShip);
+    const qualifiesFree = subtotal >= 49 || hasSubFree || fulfilmentMode === 'collect';
+    const shipping = qualifiesFree ? 0 : 3.95;
+    const total = subtotal + shipping;
+    const modeLabel = fulfilmentMode === 'collect' ? 'Free Click & Collect at Longa Café Cardiff' : (shipping === 0 ? 'Free Royal Mail Tracked 48' : 'Royal Mail Tracked 48 (£3.95)');
+    const subNote = hasSubFree ? ' &middot; Includes auto-renewing Club plan (cancel in 1 click)' : '';
+    document.getElementById('stripe-summary').innerHTML = `<strong>${totalQty} item(s)</strong> &middot; ${modeLabel}${subNote} &middot; Total: <strong style="color:var(--gold);">&pound;${total.toFixed(2)}</strong>`;
+    document.getElementById('co-addr-wrap').style.display = fulfilmentMode === 'collect' ? 'none' : 'block';
+    document.getElementById('co-addr').required = (fulfilmentMode !== 'collect');
+    document.getElementById('stripe-pay-btn').textContent = `Pay £${total.toFixed(2)} Now`;
+    document.getElementById('stripe-modal').classList.add('open');
+  }
+  function closeStripeModal() {
+    document.getElementById('stripe-modal').classList.remove('open');
+  }
+
+  async function submitSimulatedOrder(e) {
+    e.preventDefault();
+    const btn = document.getElementById('stripe-pay-btn');
+    btn.disabled = true;
+    btn.textContent = 'Processing...';
+    try {
+      const res = await fetch(`${API_BASE}/api/checkout`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          customerName: document.getElementById('co-name').value.trim(),
+          customerEmail: document.getElementById('co-email').value.trim(),
+          fulfilmentType: fulfilmentMode === 'collect' ? 'click_and_collect' : 'royal_mail_48',
+          shippingAddress: document.getElementById('co-addr').value.trim(),
+          giftNote: document.getElementById('co-gift').value.trim(),
+          items: cart.map(i => ({
+            sku: i.sku,
+            quantity: i.qty,
+            isSubscription: i.isSubscription,
+            intervalLabel: i.intervalLabel
+          }))
+        })
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Checkout failed');
+      if (data.mode === 'stripe' && data.checkoutUrl) {
+        window.location.href = data.checkoutUrl;
+        return;
+      }
+      cart = [];
+      document.getElementById('co-gift').value = '';
+      renderCart();
+      closeStripeModal();
+      alert(`Order ${data.order.id} saved to Lakebase Postgres and routed to Longa Café Packing App (/admin)!`);
+    } catch (err) {
+      alert(err.message || 'Something went wrong during checkout.');
+    } finally {
+      btn.disabled = false;
+      updateModeUI();
+    }
+  }
+
+  async function submitLead(e) {
+    e.preventDefault();
+    const msg = document.getElementById('lead-msg');
+    try {
+      const res = await fetch(`${API_BASE}/api/leads`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          firstName: document.getElementById('lead-name').value.trim(),
+          email: document.getElementById('lead-email').value.trim(),
+          source: 'harvest_list',
+          marketingOptIn: document.getElementById('lead-optin').checked
+        })
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Could not save signup');
+      msg.style.display = 'block';
+      msg.textContent = `✓ Welcome! Your £5 code is ${data.lead.welcome_code} (saved to our Harvest List).`;
+    } catch (err) {
+      msg.style.display = 'block';
+      msg.textContent = err.message;
+    }
+  }
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      closeCart(); closeStripeModal();
+      document.getElementById('mobile-nav').classList.remove('open');
+    }
+  });
+  (async function checkStripeReturn() {
+    const params = new URLSearchParams(window.location.search);
+    const sessionId = params.get('session_id');
+    if (params.get('checkout') === 'success' && sessionId) {
+      try {
+        const res = await fetch(`${API_BASE}/api/checkout/confirm?session_id=` + encodeURIComponent(sessionId));
+        const data = await res.json();
+        if (res.ok && data.order) {
+          window.history.replaceState({}, '', '/');
+          alert(`Thank you! Payment confirmed — Order ${data.order.id} has been sent straight to Longa Café Cardiff for packing.`);
+        }
+      } catch {}
+    }
+  })();
+  renderCart();
+</script>
 </body>
 </html>
