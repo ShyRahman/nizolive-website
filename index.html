@@ -1246,7 +1246,7 @@
         <div class="price-line">
           <span class="p-now">&pound;51.99</span>
           <span class="p-was">Value &pound;56.96</span>
-          <span class="p-save">Free UK Delivery</span>
+          <span class="p-save">Save &pound;4.97</span>
         </div>
         <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-LONGA', 'The Longa at Home Mezze Box', 51.99, 'Bundle')">Add Box &mdash; &pound;51.99</button>
       </div>
@@ -1260,8 +1260,8 @@
         <p class="desc">2&times;500ml Early Harvest + Dried Figs + Sun-Dried Tomatoes + Olive Oil Soap in our rigid presentation box + <strong>Handwritten Gift Note</strong>.</p>
         <div class="price-line">
           <span class="p-now">&pound;74.99</span>
-          <span class="p-was">Value &pound;79.95</span>
-          <span class="p-save">Gift Ready</span>
+          <span class="p-was">Value &pound;81.95</span>
+          <span class="p-save">Save &pound;6.96 &middot; Gift Ready</span>
         </div>
         <button type="button" class="btn btn-dark btn-full" onclick="addToCart('GFT-GOLD', 'Gold Harvest Collection (5-Item Gift Box)', 74.99, 'Gift Box')">Add Gift Box &mdash; &pound;74.99</button>
       </div>
@@ -1437,7 +1437,7 @@
     <div class="faq-list">
       <details class="faq-item" open>
         <summary>What are your verified lab results (polyphenols, acidity &amp; peroxide)?</summary>
-        <p>Our Nov 2025 Early Harvest was independently tested by the TÜRKAK-accredited Ayd&inodot;n Commodity Exchange Food Control Laboratory (<strong>ISO/IEC 17025</strong>) at <strong>494 mg/kg total polyphenols</strong> (nearly 2&times; the 250 mg/kg EU/GB high-polyphenol benchmark), <strong>0.25% free fatty acidity</strong> (over 3&times; stricter than the 0.80% legal EVOO ceiling), and a <strong>2.54 meq O&#8322;/kg peroxide value</strong> (nearly 8&times; fresher than the 20.0 limit) &mdash; following 450 mg/kg and 0.26% acidity on our Nov 2024 harvest.</p>
+        <p>Our Nov 2025 Early Harvest was independently tested by the TÜRKAK-accredited Ayd&inodot;n Commodity Exchange Food Control Laboratory (<strong>ISO/IEC 17025</strong>) at <strong>494 mg/kg total polyphenols</strong> (measured via IOC method COI/T20/Doc.29), <strong>0.25% free fatty acidity</strong> (over 3&times; stricter than the 0.80% legal EVOO ceiling), and a <strong>2.54 meq O&#8322;/kg peroxide value</strong> (nearly 8&times; fresher than the 20.0 limit) &mdash; following 450 mg/kg and 0.26% acidity on our Nov 2024 harvest.</p>
       </details>
       <details class="faq-item">
         <summary>Why is Ayd&inodot;n Memecik olive oil considered among the world&rsquo;s finest?</summary>
@@ -1533,32 +1533,26 @@
     </div>
   </div>
   <div class="drawer-foot">
+    <div style="margin-bottom:12px;">
+      <label for="drawer-gift-note" style="display:block;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-light-muted);margin-bottom:4px;">Complimentary Handwritten Gift Note (Optional)</label>
+      <input id="drawer-gift-note" type="text" maxlength="200" placeholder="e.g. Happy Birthday! Enjoy every drop." style="width:100%;background:#181714;border:1px solid var(--border-dark);color:#FFF;padding:9px 11px;border-radius:3px;font-family:inherit;font-size:16px;">
+    </div>
+    <div id="checkout-err" style="display:none;color:#F87171;font-size:0.8rem;margin-bottom:10px;"></div>
     <div class="tot-row"><span>Subtotal</span><span id="tot-sub">&pound;0.00</span></div>
     <div class="tot-row"><span>Delivery</span><span id="tot-ship">&pound;0.00</span></div>
     <div class="tot-row grand"><span>Total</span><span id="tot-grand">&pound;0.00</span></div>
-    <button type="button" class="btn btn-gold btn-full" onclick="openStripeModal()">Proceed to Secure Checkout</button>
+    <button type="button" id="drawer-checkout-btn" class="btn btn-gold btn-full" onclick="proceedToStripeCheckout()">Proceed to Secure Checkout</button>
+    <div style="text-align:center;font-size:0.72rem;color:var(--ink-light-muted);margin-top:8px;">&#128274; Powered by Stripe UK &middot; Apple Pay, Google Pay &amp; Cards</div>
   </div>
 </aside>
 
-<!-- SIMULATED STRIPE CHECKOUT MODAL -->
-<div id="stripe-modal" class="modal-overlay" onclick="if(event.target===this) closeStripeModal()">
-  <div class="modal-box">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-      <span class="eyebrow" style="margin:0;">Secure Checkout &middot; Stripe UK</span>
-      <button type="button" aria-label="Close checkout" onclick="closeStripeModal()" style="background:none;border:none;color:#FFF;font-size:1.3rem;cursor:pointer;">&times;</button>
-    </div>
-    <h3>Delivery &amp; Payment Details</h3>
-    <p id="stripe-summary" style="font-size:0.86rem;color:var(--ink-light-muted);margin:0 0 16px;"></p>
-    <form onsubmit="submitSimulatedOrder(event)">
-      <div class="modal-field"><label>Customer Full Name</label><input id="co-name" type="text" value="Sarah Evans" required></div>
-      <div class="modal-field"><label>Email (for Tracking / Pickup Alert)</label><input id="co-email" type="email" value="sarah.evans@example.co.uk" required></div>
-      <div class="modal-field" id="co-addr-wrap"><label>UK Delivery Address</label><input id="co-addr" type="text" value="42 Cathedral Road, Pontcanna, Cardiff, CF11 9LL" required></div>
-      <div class="modal-field"><label>Complimentary Handwritten Gift Note (Optional)</label><input id="co-gift" type="text" placeholder="e.g. Happy Anniversary! Enjoy every drop."></div>
-      <div style="background:#0E0E0C;border:1px solid var(--border-dark);padding:10px 12px;border-radius:4px;font-size:0.8rem;color:var(--ink-light-muted);margin-bottom:16px;">
-        &#128274; Test Card: <strong style="color:#FFF;">Visa &bull;&bull;&bull;&bull; 4242</strong> (Apple Pay / Google Pay enabled in live Stripe Checkout)
-      </div>
-      <button type="submit" id="stripe-pay-btn" class="btn btn-gold btn-full">Pay Now &amp; Route to Longa Caf&eacute;</button>
-    </form>
+<!-- BRANDED ORDER CONFIRMATION MODAL -->
+<div id="confirm-modal" class="modal-overlay" onclick="if(event.target===this) closeConfirmModal()">
+  <div class="modal-box" style="text-align:center;">
+    <span class="eyebrow" style="margin-bottom:6px;">Order Confirmed</span>
+    <h3 id="confirm-title" style="margin-bottom:10px;">Thank You for Your Order</h3>
+    <p id="confirm-body" style="font-size:0.9rem;color:#DDD7CB;margin:0 0 18px;"></p>
+    <button type="button" class="btn btn-gold btn-full" onclick="closeConfirmModal()">Continue Exploring NizOlive</button>
   </div>
 </div>
 
@@ -1568,8 +1562,18 @@
     : 'https://br-young-term-bht9xpse-api.compute.c-10.eu-central-1.aws.neon.tech';
   let selectedSize = { sku: 'EH-500', size: '500ml', price: 24.99, sub: 19.99, save: 'Save 20% (£5) · Free UK Delivery', img: '/images/bottle-500ml.png' };
   let purchaseMode = 'sub';
-  let fulfilmentMode = 'ship';
+  let fulfilmentMode = localStorage.getItem('niz_fulfilment') === 'collect' ? 'collect' : 'ship';
   let cart = [];
+  try {
+    const saved = JSON.parse(localStorage.getItem('niz_cart') || '[]');
+    if (Array.isArray(saved)) cart = saved;
+  } catch { cart = []; }
+  function saveCartState() {
+    try {
+      localStorage.setItem('niz_cart', JSON.stringify(cart));
+      localStorage.setItem('niz_fulfilment', fulfilmentMode);
+    } catch {}
+  }
 
   function esc(str) {
     return String(str || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1712,6 +1716,7 @@
     document.getElementById('tot-sub').textContent = '£' + subtotal.toFixed(2);
     document.getElementById('tot-ship').textContent = cart.length === 0 ? '—' : (shipping === 0 ? 'FREE' : '£' + shipping.toFixed(2));
     document.getElementById('tot-grand').textContent = '£' + (subtotal + shipping).toFixed(2);
+    saveCartState();
   }
 
   function openCart() {
@@ -1722,43 +1727,30 @@
     document.getElementById('cart-drawer').classList.remove('open');
     document.getElementById('drawer-backdrop').classList.remove('open');
   }
+  function openConfirmModal(title, htmlBody) {
+    document.getElementById('confirm-title').textContent = title;
+    document.getElementById('confirm-body').innerHTML = htmlBody;
+    document.getElementById('confirm-modal').classList.add('open');
+  }
+  function closeConfirmModal() {
+    document.getElementById('confirm-modal').classList.remove('open');
+  }
 
-  function openStripeModal() {
+  async function proceedToStripeCheckout() {
     if (cart.length === 0) return;
-    closeCart();
-    const totalQty = cart.reduce((s, i) => s + i.qty, 0);
-    const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
-    const hasSubFree = cart.some(i => i.freeShip);
-    const qualifiesFree = subtotal >= 49 || hasSubFree || fulfilmentMode === 'collect';
-    const shipping = qualifiesFree ? 0 : 3.95;
-    const total = subtotal + shipping;
-    const modeLabel = fulfilmentMode === 'collect' ? 'Free Click & Collect at Longa Café Cardiff' : (shipping === 0 ? 'Free Royal Mail Tracked 48' : 'Royal Mail Tracked 48 (£3.95)');
-    const subNote = hasSubFree ? ' &middot; Includes auto-renewing Club plan (cancel in 1 click)' : '';
-    document.getElementById('stripe-summary').innerHTML = `<strong>${totalQty} item(s)</strong> &middot; ${modeLabel}${subNote} &middot; Total: <strong style="color:var(--gold);">&pound;${total.toFixed(2)}</strong>`;
-    document.getElementById('co-addr-wrap').style.display = fulfilmentMode === 'collect' ? 'none' : 'block';
-    document.getElementById('co-addr').required = (fulfilmentMode !== 'collect');
-    document.getElementById('stripe-pay-btn').textContent = `Pay £${total.toFixed(2)} Now`;
-    document.getElementById('stripe-modal').classList.add('open');
-  }
-  function closeStripeModal() {
-    document.getElementById('stripe-modal').classList.remove('open');
-  }
-
-  async function submitSimulatedOrder(e) {
-    e.preventDefault();
-    const btn = document.getElementById('stripe-pay-btn');
+    const errBox = document.getElementById('checkout-err');
+    const btn = document.getElementById('drawer-checkout-btn');
+    errBox.style.display = 'none';
+    errBox.textContent = '';
     btn.disabled = true;
-    btn.textContent = 'Processing...';
+    btn.textContent = 'Connecting to Stripe...';
     try {
       const res = await fetch(`${API_BASE}/api/checkout`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          customerName: document.getElementById('co-name').value.trim(),
-          customerEmail: document.getElementById('co-email').value.trim(),
           fulfilmentType: fulfilmentMode === 'collect' ? 'click_and_collect' : 'royal_mail_48',
-          shippingAddress: document.getElementById('co-addr').value.trim(),
-          giftNote: document.getElementById('co-gift').value.trim(),
+          giftNote: (document.getElementById('drawer-gift-note')?.value || '').trim(),
           items: cart.map(i => ({
             sku: i.sku,
             quantity: i.qty,
@@ -1768,21 +1760,18 @@
         })
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'Checkout failed');
-      if (data.mode === 'stripe' && data.checkoutUrl) {
+      if (!res.ok) throw new Error(data.error || 'Unable to start checkout. Please try again.');
+      if (data.checkoutUrl) {
         window.location.href = data.checkoutUrl;
         return;
       }
-      cart = [];
-      document.getElementById('co-gift').value = '';
-      renderCart();
-      closeStripeModal();
-      alert(`Order ${data.order.id} saved to Lakebase Postgres and routed to Longa Café Packing App (/admin)!`);
+      throw new Error('Checkout redirect unavailable. Please try again.');
     } catch (err) {
-      alert(err.message || 'Something went wrong during checkout.');
+      errBox.textContent = err.message || 'Something went wrong during checkout.';
+      errBox.style.display = 'block';
     } finally {
       btn.disabled = false;
-      updateModeUI();
+      btn.textContent = 'Proceed to Secure Checkout';
     }
   }
 
@@ -1803,7 +1792,7 @@
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Could not save signup');
       msg.style.display = 'block';
-      msg.textContent = `✓ Welcome! Your £5 code is ${data.lead.welcome_code} (saved to our Harvest List).`;
+      msg.innerHTML = `&#10003; Welcome! Your &pound;5 code is <strong>${esc(data.lead.welcome_code)}</strong> (orders &pound;35+) &mdash; <a href="/tasting-guide.html" target="_blank" style="color:#FFF;text-decoration:underline;font-weight:700;">Open Your 1-Page Olive Oil Tasting Guide &rarr;</a>`;
     } catch (err) {
       msg.style.display = 'block';
       msg.textContent = err.message;
@@ -1812,7 +1801,7 @@
 
   document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') {
-      closeCart(); closeStripeModal();
+      closeCart(); closeConfirmModal();
       document.getElementById('mobile-nav').classList.remove('open');
     }
   });
@@ -1824,12 +1813,26 @@
         const res = await fetch(`${API_BASE}/api/checkout/confirm?session_id=` + encodeURIComponent(sessionId));
         const data = await res.json();
         if (res.ok && data.order) {
+          cart = [];
+          saveCartState();
+          renderCart();
           window.history.replaceState({}, '', '/');
-          alert(`Thank you! Payment confirmed — Order ${data.order.id} has been sent straight to Longa Café Cardiff for packing.`);
+          const fulfilText = data.order.fulfilment_type === 'click_and_collect'
+            ? 'Your order is queued for <strong>Free Click &amp; Collect</strong> at <strong>Longa Caf&eacute;, 180 Whitchurch Road, Cardiff CF14 3NB</strong>.'
+            : 'Your order is queued for protective packing at our Cardiff hub and insured <strong>Royal Mail Tracked 48</strong> dispatch.';
+          openConfirmModal(
+            `Order ${data.order.id} Confirmed`,
+            `${fulfilText}<br><br>A receipt has been emailed to <strong>${esc(data.order.customer_email || 'your email')}</strong>. Questions? Email <a href="mailto:hello@nizolive.co.uk" style="color:var(--gold);">hello@nizolive.co.uk</a>.`
+          );
         }
       } catch {}
+    } else if (params.get('checkout') === 'cancelled') {
+      window.history.replaceState({}, '', '/');
+      openCart();
     }
   })();
+  document.getElementById('fulfil-ship').classList.toggle('active', fulfilmentMode === 'ship');
+  document.getElementById('fulfil-collect').classList.toggle('active', fulfilmentMode === 'collect');
   renderCart();
 </script>
 </body>
