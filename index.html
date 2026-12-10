@@ -598,14 +598,81 @@
     font-size: 0.78rem;
   }
   .iso-badge strong { display: block; color: var(--gold); font-size: 0.84rem; }
+  .honours-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 38px;
+  }
+  .honour-plaque {
+    background: linear-gradient(160deg, #161512 0%, #0E0E0C 100%);
+    border: 1px solid var(--gold-muted);
+    border-radius: 4px;
+    padding: 20px 22px;
+    position: relative;
+  }
+  .honour-plaque::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 22px; right: 22px; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: 0.65;
+  }
+  .honour-medal {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .honour-plaque h4 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-weight: 400;
+    font-size: 1.22rem;
+    color: #FFF;
+    margin: 0 0 4px;
+  }
+  .honour-plaque p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--ink-light-muted);
+    line-height: 1.45;
+  }
+  .cert-drawer {
+    margin-top: 22px;
+    text-align: center;
+  }
+  .cert-drawer summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    list-style: none;
+    color: var(--gold);
+    border: 1px solid var(--gold-muted);
+    background: rgba(198,162,89,0.06);
+    padding: 10px 20px;
+    border-radius: 3px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: background 0.2s;
+  }
+  .cert-drawer summary::-webkit-details-marker { display: none; }
+  .cert-drawer summary:hover { background: rgba(198,162,89,0.14); }
   .cert-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
     gap: 14px;
-    margin-top: 32px;
+    margin-top: 22px;
+    text-align: left;
   }
   .cert-card {
-    background: #FFF;
+    background: #171613;
+    border: 1px solid var(--border-dark);
     border-radius: 4px;
     padding: 10px;
     display: flex;
@@ -613,12 +680,13 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    transition: transform 0.2s;
+    transition: transform 0.2s, border-color 0.2s;
   }
-  .cert-card:hover { transform: translateY(-3px); }
-  .cert-card img { height: 120px; width: auto; object-fit: contain; }
-  .cert-card span { font-size: 0.7rem; font-weight: 600; color: #333; margin-top: 8px; line-height: 1.25; }
-  @media (max-width: 820px) { .split-2 { grid-template-columns: 1fr; } }
+  .cert-card:hover { transform: translateY(-2px); border-color: var(--gold-muted); }
+  .cert-card img { height: 112px; width: auto; object-fit: contain; border-radius: 2px; background: #FFF; padding: 4px; }
+  .cert-card span { font-size: 0.72rem; font-weight: 600; color: #DDD7CB; margin-top: 8px; line-height: 1.25; }
+  @media (max-width: 820px) { .split-2 { grid-template-columns: 1fr; } .honours-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .honours-grid { grid-template-columns: 1fr; } }
 
   /* Section 9: Longa Café Cardiff */
   .cafe-img-wrap { position: relative; border-radius: 4px; overflow: hidden; box-shadow: var(--shadow-ivory); }
@@ -1342,20 +1410,56 @@
       </div>
     </div>
 
-    <div class="cert-grid">
-      <div class="cert-card"><img src="/images/award-london-ioooc.webp" alt="London IOOC Gold Memecik"><span>London IOOC Gold (Memecik)</span></div>
-      <div class="cert-card"><img src="/images/award-japan-2023.webp" alt="Japan Olive Oil Prize 2023 Gold Memecik"><span>Japan JOOP 2023 Gold (Memecik)</span></div>
-      <div class="cert-card"><img src="/images/award-japan-2022.webp" alt="Japan Olive Oil Prize 2022 Gold Memecik"><span>Japan JOOP 2022 Gold (Memecik)</span></div>
-      <div class="cert-card"><img src="/images/award-cioo.webp" alt="Canada IOOC Gold Memecik"><span>Canada CIOOC Gold (Memecik)</span></div>
-      <div class="cert-card"><img src="/images/award-anatolian-2024.webp" alt="Anatolian IOOC 2024 Gold Memecik"><span>Anatolian 2024 Gold (Memecik)</span></div>
-      <div class="cert-card"><img src="/images/award-anatolian-2022.webp" alt="Anatolian IOOC 2022 Gold Memecik"><span>Anatolian 2022 Gold (Memecik)</span></div>
-      <div class="cert-card"><img src="/images/award-olivinus-2023.webp" alt="Olivinus 2023 Prestigio Oro Memecik"><span>Olivinus 2023 Gold (Memecik)</span></div>
-      <div class="cert-card"><img src="/images/award-evo-2023.webp" alt="EVO IOOC 2023 Memecik"><span>EVO Italy 2023 Silver (Memecik)</span></div>
-      <div class="cert-card"><img src="/images/award-olivinus-campeon.webp" alt="Olivinus World Champion Estate Tirilye 2022"><span>Olivinus Champion (Estate Tirilye &rsquo;22)</span></div>
-      <div class="cert-card"><img src="/images/award-olivinus-oro.webp" alt="Olivinus Grand Prestige Gold Estate Tirilye 2022"><span>Olivinus Grand Gold (Estate Tirilye &rsquo;22)</span></div>
-      <div class="cert-card"><img src="/images/award-olivinus-top20.webp" alt="Olivinus World Top 20 Estate Tirilye 2022"><span>Olivinus Top 20 (Estate Tirilye &rsquo;22)</span></div>
-      <div class="cert-card"><img src="/images/award-evo-2022.webp" alt="EVO IOOC 2022 Estate Tirilye"><span>EVO Italy 2022 (Estate Tirilye)</span></div>
+    <div class="honours-grid" aria-label="International Competition Honours">
+      <div class="honour-plaque">
+        <span class="honour-medal">&#9733; Gold Quality Award</span>
+        <h4>London IOOC</h4>
+        <p>Memecik Monovarietal &middot; London International Olive Oil Competitions</p>
+      </div>
+      <div class="honour-plaque">
+        <span class="honour-medal">&#9733; Double Gold (2022 &amp; 2023)</span>
+        <h4>Japan JOOP</h4>
+        <p>Memecik Monovarietal &middot; Judged by the Italian Chamber of Commerce in Japan</p>
+      </div>
+      <div class="honour-plaque">
+        <span class="honour-medal">&#9733; Gold Quality Award</span>
+        <h4>Canada CIOOC</h4>
+        <p>Memecik Monovarietal &middot; Canada International Olive Oil Competition</p>
+      </div>
+      <div class="honour-plaque">
+        <span class="honour-medal">&#9733; Double Gold (2022 &amp; 2024)</span>
+        <h4>Anatolian IOOC</h4>
+        <p>Memecik Monovarietal &middot; International Anatolian Olive Oil Competition</p>
+      </div>
+      <div class="honour-plaque">
+        <span class="honour-medal">&#9733; Gold &amp; World Champion</span>
+        <h4>Olivinus Argentina</h4>
+        <p>2023 Memecik Prestigio Oro &middot; 2022 Estate Tirilye Champion &amp; World Top 20</p>
+      </div>
+      <div class="honour-plaque">
+        <span class="honour-medal">&#9733; Double Silver (2022 &amp; 2023)</span>
+        <h4>EVO Italy IOOC</h4>
+        <p>International Tasting Panel &middot; Memecik &amp; Estate Tirilye Honours</p>
+      </div>
     </div>
+
+    <details class="cert-drawer">
+      <summary>View All 12 Original Competition Certificates &#9662;</summary>
+      <div class="cert-grid">
+        <div class="cert-card"><img src="/images/award-london-ioooc.webp" alt="London IOOC Gold Memecik" loading="lazy"><span>London IOOC Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-japan-2023.webp" alt="Japan Olive Oil Prize 2023 Gold Memecik" loading="lazy"><span>Japan JOOP 2023 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-japan-2022.webp" alt="Japan Olive Oil Prize 2022 Gold Memecik" loading="lazy"><span>Japan JOOP 2022 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-cioo.webp" alt="Canada IOOC Gold Memecik" loading="lazy"><span>Canada CIOOC Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-anatolian-2024.webp" alt="Anatolian IOOC 2024 Gold Memecik" loading="lazy"><span>Anatolian 2024 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-anatolian-2022.webp" alt="Anatolian IOOC 2022 Gold Memecik" loading="lazy"><span>Anatolian 2022 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-olivinus-2023.webp" alt="Olivinus 2023 Prestigio Oro Memecik" loading="lazy"><span>Olivinus 2023 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-evo-2023.webp" alt="EVO IOOC 2023 Memecik" loading="lazy"><span>EVO Italy 2023 Silver (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-olivinus-campeon.webp" alt="Olivinus World Champion Estate Tirilye 2022" loading="lazy"><span>Olivinus Champion (Estate Tirilye &rsquo;22)</span></div>
+        <div class="cert-card"><img src="/images/award-olivinus-oro.webp" alt="Olivinus Grand Prestige Gold Estate Tirilye 2022" loading="lazy"><span>Olivinus Grand Gold (Estate Tirilye &rsquo;22)</span></div>
+        <div class="cert-card"><img src="/images/award-olivinus-top20.webp" alt="Olivinus World Top 20 Estate Tirilye 2022" loading="lazy"><span>Olivinus Top 20 (Estate Tirilye &rsquo;22)</span></div>
+        <div class="cert-card"><img src="/images/award-evo-2022.webp" alt="EVO IOOC 2022 Estate Tirilye" loading="lazy"><span>EVO Italy 2022 (Estate Tirilye)</span></div>
+      </div>
+    </details>
   </div>
 </section>
 
