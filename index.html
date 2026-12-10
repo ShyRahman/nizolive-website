@@ -390,7 +390,7 @@
   .buybox-rating .stars { color: #B88B2B; letter-spacing: 2px; margin-right: 6px; }
 
   .field-label { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-dark-muted); margin-bottom: 8px; display: block; }
-  .size-pills { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 20px; }
+  .size-pills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 20px; }
   .size-pill {
     border: 1px solid var(--border-ivory);
     background: #FAF8F4;
@@ -1098,7 +1098,6 @@
         <button type="button" class="size-pill active" data-sku="EH-500" data-size="500ml" data-price="24.99" data-sub="19.99" data-save="Save 20% (£5) · Free UK Delivery" data-img="/images/bottle-500ml.png" onclick="selectSize(this)"><strong>500ml</strong><span>&pound;24.99</span></button>
         <button type="button" class="size-pill" data-sku="EH-1L" data-size="1L Tin" data-price="34.99" data-sub="29.99" data-save="Save £5 · Free UK Delivery" data-img="/images/early-harvest-1l.png" onclick="selectSize(this)"><strong>1L Tin</strong><span>&pound;34.99</span></button>
         <button type="button" class="size-pill" data-sku="EH-2L" data-size="2L Tin" data-price="62.99" data-sub="" data-save="" data-img="/images/early-harvest-2l.png" onclick="selectSize(this)"><strong>2L Tin</strong><span>&pound;62.99</span></button>
-        <button type="button" class="size-pill" data-sku="EH-3L" data-size="3L Tin" data-price="88.99" data-sub="" data-save="" data-img="/images/early-harvest-3l.jpg" onclick="selectSize(this)"><strong>3L Tin</strong><span>&pound;88.99</span></button>
       </div>
       <div id="sub-avail-note" style="display:none;font-size:0.78rem;color:#5A554C;margin:-12px 0 16px;">Golden Harvest Club subscriptions are available on 500ml &amp; 1L formats.</div>
 
@@ -1262,7 +1261,6 @@
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
           <button type="button" class="btn btn-gold" onclick="addToCart('RH-1L', 'Ripe Harvest 1L Tin', 22.99, 'One-Off')">Add 1L &mdash; &pound;22.99</button>
           <button type="button" class="btn btn-ghost" onclick="addToCart('RH-2L', 'Ripe Harvest 2L Tin', 42.99, 'One-Off')">Add 2L &mdash; &pound;42.99</button>
-          <button type="button" class="btn btn-ghost" onclick="addToCart('RH-3L', 'Ripe Harvest 3L Tin', 58.99, 'One-Off')">Add 3L &mdash; &pound;58.99</button>
         </div>
       </div>
     </div>
@@ -1337,17 +1335,17 @@
       <div class="product-card">
         <span class="card-tag">Best Value &middot; Free UK Delivery</span>
         <div class="card-img-box">
-          <img src="/images/early-harvest-3l.jpg" alt="Early Harvest 3L Tin">
+          <img src="/images/early-harvest-2l.png" alt="Early Harvest 2L Tin">
           <img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L">
         </div>
-        <h3>The 4L Estate Reserve</h3>
-        <p class="desc">3L Early Harvest Tin (&pound;88.99) + 1L Ripe Harvest Tin (&pound;22.99) &mdash; our best price per litre, with Free UK Delivery.</p>
+        <h3>The 3L Estate Reserve</h3>
+        <p class="desc">2L Early Harvest Tin (&pound;62.99) + 1L Ripe Harvest Tin (&pound;22.99) &mdash; our best price per litre, with Free UK Delivery.</p>
         <div class="price-line">
-          <span class="p-now">&pound;99.99</span>
-          <span class="p-was">Value &pound;111.98</span>
-          <span class="p-save">Save &pound;11.99</span>
+          <span class="p-now">&pound;77.99</span>
+          <span class="p-was">Value &pound;85.98</span>
+          <span class="p-save">Save &pound;7.99</span>
         </div>
-        <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-RES4L', 'The 4L Estate Reserve', 99.99, 'Bundle')">Add Reserve &mdash; &pound;99.99</button>
+        <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-RES4L', 'The 3L Estate Reserve (2L Early + 1L Ripe)', 77.99, 'Bundle')">Add Reserve &mdash; &pound;77.99</button>
       </div>
     </div>
 
