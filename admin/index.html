@@ -156,7 +156,10 @@
   function printPackingSlip(id) {
     const o = orders.find(x => x.id === id);
     if (!o) return;
-    const addr = o.shipping_address?.full || 'Click & Collect — Longa Café Cardiff';
+    const isCollect = o.fulfilment_type === 'click_and_collect';
+    const addr = isCollect
+      ? 'Click & Collect — Longa Café Cardiff'
+      : (o.shipping_address?.full || 'UK Delivery (check Stripe Dashboard for address)');
     const itemsHtml = (o.items || []).map(i => `<div>&bull; ${esc(i.product_name)} &times;${i.quantity}</div>`).join('');
     document.getElementById('print-sheet').innerHTML = `
       <div style="border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:8px;font-weight:700;display:flex;justify-content:space-between;">
@@ -199,9 +202,11 @@
     }
 
     el.innerHTML = filtered.map(o => {
-      const addr = o.shipping_address?.full || 'Click & Collect — Longa Café Cardiff';
-      const itemsHtml = (o.items || []).map(i => `${esc(i.product_name)} &times;${i.quantity}`).join('<br>');
       const isCollect = o.fulfilment_type === 'click_and_collect';
+      const addr = isCollect
+        ? 'Click & Collect — Longa Café Cardiff'
+        : (o.shipping_address?.full || 'UK Delivery (check Stripe Dashboard for address)');
+      const itemsHtml = (o.items || []).map(i => `${esc(i.product_name)} &times;${i.quantity}`).join('<br>');
       let btns = '';
       if (o.status === 'new') {
         btns = `<button class="btn btn-gold" onclick="updateStatus('${o.id}','packing','3Ds Packing started: check cap seal, air-column sleeve, double-wall box.')">1. Start Packing</button>`;
