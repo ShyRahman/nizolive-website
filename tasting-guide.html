@@ -22,6 +22,21 @@
   @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
   @media print { body { background: #FFF; color: #000; padding: 0; } .sheet { background: #FFF; border: none; color: #000; } h1, h2, h3, .card strong { color: #000; } p, li { color: #222; } .no-print { display: none; } }
 </style>
+<!-- Google Analytics 4 (Consent Mode v2) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("consent", "default", {
+    analytics_storage: (function(){ try { return localStorage.getItem("niz_cookie_consent") === "granted" ? "granted" : "denied"; } catch(e){ return "denied"; } })(),
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied"
+  });
+  gtag("js", new Date());
+  gtag("config", "G-V5377WT3TJ", { anonymize_ip: true });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V5377WT3TJ"></script>
+<script defer src="/analytics.js"></script>
 </head>
 <body>
 <div class="sheet">

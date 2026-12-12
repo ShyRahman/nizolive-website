@@ -1112,6 +1112,21 @@
     footer.site-footer { padding-bottom: 110px; }
   }
 </style>
+<!-- Google Analytics 4 (Consent Mode v2) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("consent", "default", {
+    analytics_storage: (function(){ try { return localStorage.getItem("niz_cookie_consent") === "granted" ? "granted" : "denied"; } catch(e){ return "denied"; } })(),
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied"
+  });
+  gtag("js", new Date());
+  gtag("config", "G-V5377WT3TJ", { anonymize_ip: true });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V5377WT3TJ"></script>
+<script defer src="/analytics.js"></script>
 </head>
 <body>
 
@@ -1164,7 +1179,7 @@
     </div>
     <div class="hero-visual">
       <div class="hero-bottle-wrap">
-        <img src="/images/lifestyle-1.jpg" alt="NizOlive Memecik Early Harvest Extra Virgin Olive Oil bottle — The Golden Mark of the Aegean">
+        <img src="/images/lifestyle-1.jpg" alt="NizOlive Memecik Early Harvest Extra Virgin Olive Oil bottle — The Golden Mark of the Aegean" fetchpriority="high" decoding="async">
       </div>
       <div class="hero-spec-card">
         <div><strong>494 mg/kg</strong><span>Polyphenols</span></div>
@@ -1193,13 +1208,13 @@
     <div>
       <div class="stage-card">
         <span class="stage-badge" id="stage-badge">2025/26 Early Harvest &middot; Batch #AYD-EH01</span>
-        <img id="stage-img" src="/images/bottle-500ml.png" alt="NizOlive Early Harvest 500ml">
+        <img id="stage-img" src="/images/bottle-500ml.png" alt="NizOlive Early Harvest 500ml" decoding="async">
       </div>
       <div class="thumb-row">
-        <button type="button" class="thumb-btn active" onclick="setStageImage('/images/bottle-500ml.png', this)"><img src="/images/bottle-500ml.png" alt="500ml bottle"></button>
-        <button type="button" class="thumb-btn" onclick="setStageImage('/images/lifestyle-1.jpg', this)"><img src="/images/lifestyle-1.jpg" alt="Lifestyle bottle"></button>
-        <button type="button" class="thumb-btn" onclick="setStageImage('/images/awards-wheel-bottle.jpg', this)"><img src="/images/awards-wheel-bottle.jpg" alt="Award medals"></button>
-        <button type="button" class="thumb-btn" onclick="setStageImage('/images/early-harvest-1l.png', this)"><img src="/images/early-harvest-1l.png" alt="1L Tin"></button>
+        <button type="button" class="thumb-btn active" onclick="setStageImage('/images/bottle-500ml.png', this)"><img src="/images/bottle-500ml.png" alt="500ml bottle" loading="lazy" decoding="async"></button>
+        <button type="button" class="thumb-btn" onclick="setStageImage('/images/lifestyle-1.jpg', this)"><img src="/images/lifestyle-1.jpg" alt="Lifestyle bottle" loading="lazy" decoding="async"></button>
+        <button type="button" class="thumb-btn" onclick="setStageImage('/images/awards-wheel-bottle.jpg', this)"><img src="/images/awards-wheel-bottle.jpg" alt="Award medals" loading="lazy" decoding="async"></button>
+        <button type="button" class="thumb-btn" onclick="setStageImage('/images/early-harvest-1l.png', this)"><img src="/images/early-harvest-1l.png" alt="1L Tin" loading="lazy" decoding="async"></button>
       </div>
     </div>
 
@@ -1346,7 +1361,7 @@
             <span class="eyebrow" style="margin-bottom:4px;">Drizzle, Dip &amp; Daily Ritual</span>
             <h3 style="font-size:1.65rem;">Early Harvest Memecik</h3>
           </div>
-          <div class="harvest-img-mat"><img src="/images/bottle-500ml.png" alt="Early Harvest 500ml"></div>
+          <div class="harvest-img-mat"><img src="/images/bottle-500ml.png" alt="Early Harvest 500ml" loading="lazy" decoding="async"></div>
         </div>
         <p style="margin:0;color:var(--ink-light-muted);font-size:0.9rem;">Hand-picked green in October/November. Emerald-green colour, aroma of crushed tomato leaf and green grass, and the unmistakable peppery throat finish that signals high polyphenols.</p>
         <div>
@@ -1366,7 +1381,7 @@
             <span class="eyebrow" style="margin-bottom:4px;">Roast, Saut&eacute; &amp; Everyday Cooking</span>
             <h3 style="font-size:1.65rem;">Ripe Harvest Memecik</h3>
           </div>
-          <div class="harvest-img-mat"><img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L Tin"></div>
+          <div class="harvest-img-mat"><img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L Tin" loading="lazy" decoding="async"></div>
         </div>
         <p style="margin:0;color:var(--ink-light-muted);font-size:0.9rem;">Harvested later in the season for silky golden balance, sweet almond notes, and gentle warmth. Same single-estate Ayd&inodot;n purity, priced for generous everyday pouring.</p>
         <div>
@@ -1384,7 +1399,7 @@
     <div class="chart-toggle-box">
       <button type="button" class="btn btn-ghost" onclick="document.getElementById('harvest-chart').classList.toggle('open')">Toggle Full Early vs. Ripe Harvest Guide</button>
       <div id="harvest-chart" class="chart-drawer">
-        <img src="/images/early-vs-ripe-harvest-chart.png" alt="Early Harvest vs Ripe Harvest official comparison chart">
+        <img src="/images/early-vs-ripe-harvest-chart.png" alt="Early Harvest vs Ripe Harvest official comparison chart" loading="lazy" decoding="async">
       </div>
     </div>
   </div>
@@ -1404,8 +1419,8 @@
       <div class="product-card highlight">
         <span class="card-tag">Most Popular &middot; Free UK Delivery</span>
         <div class="card-img-box">
-          <img src="/images/early-harvest-1l.png" alt="Early Harvest 1L">
-          <img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L">
+          <img src="/images/early-harvest-1l.png" alt="Early Harvest 1L" loading="lazy" decoding="async">
+          <img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L" loading="lazy" decoding="async">
         </div>
         <h3>The &ldquo;Cook &amp; Finish&rdquo; Kitchen Duo</h3>
         <p class="desc">1L Early Harvest Tin (&pound;34.99) + 1L Ripe Harvest Tin (&pound;22.99) &mdash; everything you need to cook &amp; finish, with Free UK Delivery.</p>
@@ -1420,8 +1435,8 @@
       <div class="product-card">
         <span class="card-tag">Foodie Discovery &middot; Free UK Delivery</span>
         <div class="card-img-box">
-          <img src="/images/bottle-500ml.png" alt="500ml Bottle">
-          <img src="/images/dried-figs.png" alt="Dried Figs">
+          <img src="/images/bottle-500ml.png" alt="500ml Bottle" loading="lazy" decoding="async">
+          <img src="/images/dried-figs.png" alt="Dried Figs" loading="lazy" decoding="async">
         </div>
         <h3>The &ldquo;Longa at Home&rdquo; Mezze Box</h3>
         <p class="desc">500ml Early Harvest + Dried Figs in EVOO + Sun-Dried Tomatoes (420g) + Artisan Olive Oil Soap &mdash; with Free UK Delivery.</p>
@@ -1436,7 +1451,7 @@
       <div class="product-card">
         <span class="card-tag">Flagship Gift &middot; Free UK Delivery</span>
         <div class="card-img-box">
-          <img src="/images/gift-box.png" alt="Gold Harvest Collection Gift Box">
+          <img src="/images/gift-box.png" alt="Gold Harvest Collection Gift Box" loading="lazy" decoding="async">
         </div>
         <h3>Gold Harvest Collection</h3>
         <p class="desc">2&times;500ml Early Harvest + Dried Figs + Sun-Dried Tomatoes + Olive Oil Soap in our rigid presentation box + <strong>Handwritten Gift Note</strong>.</p>
@@ -1451,8 +1466,8 @@
       <div class="product-card">
         <span class="card-tag">Best Value &middot; Free UK Delivery</span>
         <div class="card-img-box">
-          <img src="/images/early-harvest-2l.png" alt="Early Harvest 2L Tin">
-          <img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L">
+          <img src="/images/early-harvest-2l.png" alt="Early Harvest 2L Tin" loading="lazy" decoding="async">
+          <img src="/images/ripe-harvest-1l.png" alt="Ripe Harvest 1L" loading="lazy" decoding="async">
         </div>
         <h3>The 3L Estate Reserve</h3>
         <p class="desc">2L Early Harvest Tin (&pound;62.99) + 1L Ripe Harvest Tin (&pound;22.99) &mdash; our best price per litre, with Free UK Delivery.</p>
@@ -1469,21 +1484,21 @@
     <p style="margin:0;font-size:0.9rem;color:var(--ink-dark-muted);">Pair our small-batch Aydın pantry jars or olive oil soap with any bottle to unlock Free UK Delivery at &pound;49.</p>
     <div class="pantry-grid">
       <div class="pantry-card">
-        <img src="/images/dried-figs.png" alt="Dried Figs in EVOO">
+        <img src="/images/dried-figs.png" alt="Dried Figs in EVOO" loading="lazy" decoding="async">
         <h4>Dried Figs in EVOO</h4>
         <div class="p-meta">Ayd&inodot;n figs steeped in cold-pressed EVOO</div>
         <div class="p-val">&pound;15.99</div>
         <button type="button" class="btn btn-ghost-dark btn-full" style="padding:9px 12px;font-size:0.74rem;" onclick="addToCart('PAN-FIGS', 'Dried Figs in EVOO', 15.99, 'Pantry')">Add &mdash; &pound;15.99</button>
       </div>
       <div class="pantry-card">
-        <img src="/images/sun-dried-tomatoes.png" alt="Sun-Dried Tomatoes 420g">
+        <img src="/images/sun-dried-tomatoes.png" alt="Sun-Dried Tomatoes 420g" loading="lazy" decoding="async">
         <h4>Sun-Dried Tomatoes 420g</h4>
         <div class="p-meta">Aegean tomatoes cured in 100% EVOO</div>
         <div class="p-val">&pound;10.99</div>
         <button type="button" class="btn btn-ghost-dark btn-full" style="padding:9px 12px;font-size:0.74rem;" onclick="addToCart('PAN-TOM', 'Sun-Dried Tomatoes in EVOO 420g', 10.99, 'Pantry')">Add &mdash; &pound;10.99</button>
       </div>
       <div class="pantry-card">
-        <img src="/images/olive-oil-soap.png" alt="Olive Oil Soap">
+        <img src="/images/olive-oil-soap.png" alt="Olive Oil Soap" loading="lazy" decoding="async">
         <h4>Artisan Olive Oil Soap</h4>
         <div class="p-meta">Traditional bar &middot; Basket add-on (incl. 20% VAT)</div>
         <div class="p-val">&pound;4.99</div>
@@ -1519,7 +1534,7 @@
         </div>
       </div>
       <div>
-        <img src="/images/awards-wheel-bottle.jpg" alt="NizOlive bottle surrounded by international gold award medals" style="border-radius:4px;box-shadow:var(--shadow-luxury);">
+        <img src="/images/awards-wheel-bottle.jpg" alt="NizOlive bottle surrounded by international gold award medals" style="border-radius:4px;box-shadow:var(--shadow-luxury);" loading="lazy" decoding="async">
       </div>
     </div>
 
@@ -1559,18 +1574,18 @@
     <details class="cert-drawer">
       <summary>View All 12 Original Competition Certificates &#9662;</summary>
       <div class="cert-grid">
-        <div class="cert-card"><img src="/images/award-london-ioooc.webp" alt="London IOOC Gold Memecik" loading="lazy"><span>London IOOC Gold (Memecik)</span></div>
-        <div class="cert-card"><img src="/images/award-japan-2023.webp" alt="Japan Olive Oil Prize 2023 Gold Memecik" loading="lazy"><span>Japan JOOP 2023 Gold (Memecik)</span></div>
-        <div class="cert-card"><img src="/images/award-japan-2022.webp" alt="Japan Olive Oil Prize 2022 Gold Memecik" loading="lazy"><span>Japan JOOP 2022 Gold (Memecik)</span></div>
-        <div class="cert-card"><img src="/images/award-cioo.webp" alt="Canada IOOC Gold Memecik" loading="lazy"><span>Canada CIOOC Gold (Memecik)</span></div>
-        <div class="cert-card"><img src="/images/award-anatolian-2024.webp" alt="Anatolian IOOC 2024 Gold Memecik" loading="lazy"><span>Anatolian 2024 Gold (Memecik)</span></div>
-        <div class="cert-card"><img src="/images/award-anatolian-2022.webp" alt="Anatolian IOOC 2022 Gold Memecik" loading="lazy"><span>Anatolian 2022 Gold (Memecik)</span></div>
-        <div class="cert-card"><img src="/images/award-olivinus-2023.webp" alt="Olivinus 2023 Prestigio Oro Memecik" loading="lazy"><span>Olivinus 2023 Gold (Memecik)</span></div>
-        <div class="cert-card"><img src="/images/award-evo-2023.webp" alt="EVO IOOC 2023 Memecik" loading="lazy"><span>EVO Italy 2023 Silver (Memecik)</span></div>
-        <div class="cert-card"><img src="/images/award-olivinus-campeon.webp" alt="Olivinus World Champion Estate Tirilye 2022" loading="lazy"><span>Olivinus Champion (Estate Tirilye &rsquo;22)</span></div>
-        <div class="cert-card"><img src="/images/award-olivinus-oro.webp" alt="Olivinus Grand Prestige Gold Estate Tirilye 2022" loading="lazy"><span>Olivinus Grand Gold (Estate Tirilye &rsquo;22)</span></div>
-        <div class="cert-card"><img src="/images/award-olivinus-top20.webp" alt="Olivinus World Top 20 Estate Tirilye 2022" loading="lazy"><span>Olivinus Top 20 (Estate Tirilye &rsquo;22)</span></div>
-        <div class="cert-card"><img src="/images/award-evo-2022.webp" alt="EVO IOOC 2022 Estate Tirilye" loading="lazy"><span>EVO Italy 2022 (Estate Tirilye)</span></div>
+        <div class="cert-card"><img src="/images/award-london-ioooc.webp" alt="London IOOC Gold Memecik" loading="lazy" decoding="async"><span>London IOOC Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-japan-2023.webp" alt="Japan Olive Oil Prize 2023 Gold Memecik" loading="lazy" decoding="async"><span>Japan JOOP 2023 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-japan-2022.webp" alt="Japan Olive Oil Prize 2022 Gold Memecik" loading="lazy" decoding="async"><span>Japan JOOP 2022 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-cioo.webp" alt="Canada IOOC Gold Memecik" loading="lazy" decoding="async"><span>Canada CIOOC Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-anatolian-2024.webp" alt="Anatolian IOOC 2024 Gold Memecik" loading="lazy" decoding="async"><span>Anatolian 2024 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-anatolian-2022.webp" alt="Anatolian IOOC 2022 Gold Memecik" loading="lazy" decoding="async"><span>Anatolian 2022 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-olivinus-2023.webp" alt="Olivinus 2023 Prestigio Oro Memecik" loading="lazy" decoding="async"><span>Olivinus 2023 Gold (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-evo-2023.webp" alt="EVO IOOC 2023 Memecik" loading="lazy" decoding="async"><span>EVO Italy 2023 Silver (Memecik)</span></div>
+        <div class="cert-card"><img src="/images/award-olivinus-campeon.webp" alt="Olivinus World Champion Estate Tirilye 2022" loading="lazy" decoding="async"><span>Olivinus Champion (Estate Tirilye &rsquo;22)</span></div>
+        <div class="cert-card"><img src="/images/award-olivinus-oro.webp" alt="Olivinus Grand Prestige Gold Estate Tirilye 2022" loading="lazy" decoding="async"><span>Olivinus Grand Gold (Estate Tirilye &rsquo;22)</span></div>
+        <div class="cert-card"><img src="/images/award-olivinus-top20.webp" alt="Olivinus World Top 20 Estate Tirilye 2022" loading="lazy" decoding="async"><span>Olivinus Top 20 (Estate Tirilye &rsquo;22)</span></div>
+        <div class="cert-card"><img src="/images/award-evo-2022.webp" alt="EVO IOOC 2022 Estate Tirilye" loading="lazy" decoding="async"><span>EVO Italy 2022 (Estate Tirilye)</span></div>
       </div>
     </details>
   </div>
@@ -1585,7 +1600,7 @@
         <span class="gfg-name">The Good Food Guide</span>
         <span class="gfg-sub">Longa Caf&eacute; &middot; Cardiff</span>
       </div>
-      <img src="/images/awards-table.png" alt="Turkish breakfast and olive oil spread served at Longa Café Cardiff">
+      <img src="/images/awards-table.png" alt="Turkish breakfast and olive oil spread served at Longa Café Cardiff" loading="lazy" decoding="async">
       <div class="cafe-badge">180 Whitchurch Rd, Cardiff CF14 3NB</div>
     </div>
     <div>

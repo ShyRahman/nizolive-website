@@ -114,6 +114,21 @@
   .journal-links ul { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
   .footer-legal { text-align: center; font-size: 0.74rem; color: #7C776F; margin-top: 28px; }
 </style>
+<!-- Google Analytics 4 (Consent Mode v2) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("consent", "default", {
+    analytics_storage: (function(){ try { return localStorage.getItem("niz_cookie_consent") === "granted" ? "granted" : "denied"; } catch(e){ return "denied"; } })(),
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied"
+  });
+  gtag("js", new Date());
+  gtag("config", "G-V5377WT3TJ", { anonymize_ip: true });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V5377WT3TJ"></script>
+<script defer src="/analytics.js"></script>
 </head>
 <body>
 <header class="topbar">

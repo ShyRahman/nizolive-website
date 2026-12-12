@@ -14,6 +14,21 @@
   p, li { color: #CCC6BA; }
   a { color: #C6A259; }
 </style>
+<!-- Google Analytics 4 (Consent Mode v2) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("consent", "default", {
+    analytics_storage: (function(){ try { return localStorage.getItem("niz_cookie_consent") === "granted" ? "granted" : "denied"; } catch(e){ return "denied"; } })(),
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied"
+  });
+  gtag("js", new Date());
+  gtag("config", "G-V5377WT3TJ", { anonymize_ip: true });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V5377WT3TJ"></script>
+<script defer src="/analytics.js"></script>
 </head>
 <body>
 <div class="wrap">
