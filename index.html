@@ -2079,6 +2079,30 @@
   document.getElementById('fulfil-ship').classList.toggle('active', fulfilmentMode === 'ship');
   document.getElementById('fulfil-collect').classList.toggle('active', fulfilmentMode === 'collect');
   renderCart();
+
+  // Auto-select matching SKU from Google Shopping / Meta ?sku= deep links
+  (function () {
+    const skuParam = new URLSearchParams(window.location.search).get('sku');
+    if (!skuParam) return;
+    const sku = skuParam.trim().toUpperCase();
+    const pill = document.querySelector('.size-pill[data-sku="' + sku.replace(/"/g, '') + '"]');
+    if (pill) {
+      selectSize(pill);
+      selectMode('one');
+      return;
+    }
+    const btns = document.querySelectorAll('button[onclick*="addToCart("]');
+    for (const btn of btns) {
+      const oc = btn.getAttribute('onclick') || '';
+      if (oc.includes("'" + sku + "'") || oc.includes('"' + sku + '"')) {
+        const card = btn.closest('.bundle-card, .pantry-card, .harvest-card') || btn;
+        card.style.outline = '2px solid #C6A259';
+        card.style.outlineOffset = '4px';
+        setTimeout(() => card.scrollIntoView({ behavior: 'smooth', block: 'center' }), 150);
+        break;
+      }
+    }
+  })();
 </script>
 </body>
 </html>
