@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Page Moved | NizOlive UK</title>
+<style>
+html,body{margin:0;background:#0B0B0A;color:#F7F5F0;font-family:Georgia,serif}
+body{display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;min-height:100vh;box-sizing:border-box}
+main{max-width:520px}
+h1{font-weight:400;font-size:2rem;letter-spacing:.04em;margin:0 0 12px;color:#C6A259}
+p{line-height:1.6;margin:0 0 20px}
+a{color:#C6A259}
+nav{display:flex;flex-direction:column;gap:12px}
+nav a{border:1px solid #C6A259;padding:12px 16px;text-decoration:none;border-radius:2px}
+nav a:hover{background:#C6A259;color:#0B0B0A}
+#moved{display:none}
+</style>
+</head>
+<body>
+<main id="redirecting"><p>Redirecting to NizOlive UK...</p></main>
+<main id="moved">
+<h1>Page Moved</h1>
+<p>This page has moved or no longer exists. Here are some places to continue:</p>
+<nav>
+<a href="https://www.nizolive.co.uk/?sku=EH-1L#buybox">Shop Early Harvest</a>
+<a href="https://www.nizolive.co.uk/#bundles">Bundles</a>
+<a href="https://www.nizolive.co.uk/high-polyphenol-olive-oil-uk.html">Harvest Journal</a>
+<a href="https://www.nizolive.co.uk/">Home</a>
+</nav>
+</main>
+<script>
+(function () {
+  var base = "https://www.nizolive.co.uk";
+  var path = window.location.pathname.toLowerCase();
+  if (path.indexOf("/product-page/") === 0) {
+    var t = "/#buybox";
+    if (/ripe/.test(path)) t = "/?sku=RH-1L#early-vs-ripe";
+    else if (/fig/.test(path)) t = "/?sku=PAN-FIGS#bundles";
+    else if (/tomato/.test(path)) t = "/?sku=PAN-TOM#bundles";
+    else if (/soap/.test(path)) t = "/?sku=PAN-SOAP#bundles";
+    else if (/2000|2l|2-l|2litre|2-litre/.test(path)) t = "/?sku=EH-2L#buybox";
+    else if (/250/.test(path)) t = "/?sku=EH-250#buybox";
+    else if (/500/.test(path)) t = "/?sku=EH-500#buybox";
+    window.location.replace(base + t);
+    return;
+  }
+  document.getElementById("redirecting").style.display = "none";
+  document.getElementById("moved").style.display = "block";
+})();
+</script>
+<noscript><style>#redirecting{display:none}#moved{display:block}</style></noscript>
+</body>
+</html>
