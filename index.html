@@ -610,6 +610,9 @@
   .size-pill.active { border-color: #141412; background: #141412; }
   .size-pill.active strong { color: #FFF; }
   .size-pill.active span { color: var(--gold); }
+  .size-pill .unit-price { display:block; font-style:normal; font-size:0.66rem; margin-top:2px; color: var(--ink-dark-muted); opacity:.85; }
+  .size-pill.active .unit-price { color:#DDD7CB; }
+  .unit-price { font-size:0.72rem; color: var(--ink-dark-muted); margin:-4px 0 8px; }
 
   .mode-cards { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
   .mode-card {
@@ -1314,10 +1317,10 @@
 
       <span class="field-label">1. Choose Format</span>
       <div class="size-pills" id="size-pills">
-        <button type="button" class="size-pill" data-sku="EH-250" data-size="250ml" data-price="13.99" data-sub="" data-save="" data-img="/images/bottle-250ml.png" onclick="selectSize(this)"><strong>250ml</strong><span>&pound;13.99</span></button>
-        <button type="button" class="size-pill active" data-sku="EH-500" data-size="500ml" data-price="24.99" data-sub="19.99" data-save="Save 20% (£5) · Free UK Delivery" data-img="/images/bottle-500ml.png" onclick="selectSize(this)"><strong>500ml</strong><span>&pound;24.99</span></button>
-        <button type="button" class="size-pill" data-sku="EH-1L" data-size="1L Tin" data-price="34.99" data-sub="29.99" data-save="Save £5 · Free UK Delivery" data-img="/images/early-harvest-1l.png" onclick="selectSize(this)"><strong>1L Tin</strong><span>&pound;34.99</span></button>
-        <button type="button" class="size-pill" data-sku="EH-2L" data-size="2L Tin" data-price="62.99" data-sub="" data-save="" data-img="/images/early-harvest-2l.png" onclick="selectSize(this)"><strong>2L Tin</strong><span>&pound;62.99</span></button>
+        <button type="button" class="size-pill" data-sku="EH-250" data-size="250ml" data-price="13.99" data-sub="" data-save="" data-img="/images/bottle-250ml.png" onclick="selectSize(this)"><strong>250ml</strong><span>&pound;13.99</span><em class="unit-price">£55.96/L</em></button>
+        <button type="button" class="size-pill active" data-sku="EH-500" data-size="500ml" data-price="24.99" data-sub="19.99" data-save="Save 20% (£5) · Free UK Delivery" data-img="/images/bottle-500ml.png" onclick="selectSize(this)"><strong>500ml</strong><span>&pound;24.99</span><em class="unit-price">£49.98/L</em></button>
+        <button type="button" class="size-pill" data-sku="EH-1L" data-size="1L Tin" data-price="34.99" data-sub="29.99" data-save="Save £5 · Free UK Delivery" data-img="/images/early-harvest-1l.png" onclick="selectSize(this)"><strong>1L Tin</strong><span>&pound;34.99</span><em class="unit-price">£34.99/L</em></button>
+        <button type="button" class="size-pill" data-sku="EH-2L" data-size="2L Tin" data-price="62.99" data-sub="" data-save="" data-img="/images/early-harvest-2l.png" onclick="selectSize(this)"><strong>2L Tin</strong><span>&pound;62.99</span><em class="unit-price">£31.50/L</em></button>
       </div>
       <div id="sub-avail-note" style="display:none;font-size:0.78rem;color:#5A554C;margin:-12px 0 16px;">Golden Harvest Club subscriptions are available on 500ml &amp; 1L formats.</div>
 
@@ -1340,8 +1343,8 @@
             <li><strong>10% Off at Longa Caf&eacute; Cardiff:</strong> Exclusive subscriber discount when you dine or grab coffee (show your Club confirmation)</li>
           </ul>
           <select id="sub-freq" class="freq-select" onclick="event.stopPropagation()" onchange="updateModeUI()">
-            <option value="Monthly">Deliver every 30 days (Most popular)</option>
-            <option value="Bi-Monthly">Deliver every 60 days</option>
+            <option value="Monthly">Deliver every month (Most popular)</option>
+            <option value="Bi-Monthly">Deliver every 2 months (billed every 2 months)</option>
           </select>
           <div style="margin:8px 0 0 28px;font-size:0.74rem;color:#5A554C;">Auto-renews at your chosen interval. Renewal reminder emailed beforehand. 14-day cooling-off right; pause, skip, or cancel in 1 click anytime.</div>
         </div>
@@ -1478,6 +1481,7 @@
           <div class="meter"><div class="meter-label"><span>High-Heat Cooking Stability</span><span>High</span></div><div class="meter-track"><div class="meter-fill" style="width:90%;"></div></div></div>
         </div>
         <p style="margin:0;font-size:0.84rem;color:#DDD;"><strong>Best for:</strong> Roasting vegetables, pan-searing, Mediterranean stews, olive oil cakes, and family cooking.</p>
+        <div class="unit-price" style="color:#DDD7CB;margin:0;">1L: £22.99/L &middot; 2L: £21.50/L</div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
           <button type="button" class="btn btn-gold" onclick="addToCart('RH-1L', 'Ripe Harvest 1L Tin', 22.99, 'One-Off')">Add 1L &mdash; &pound;22.99</button>
           <button type="button" class="btn btn-ghost" onclick="addToCart('RH-2L', 'Ripe Harvest 2L Tin', 42.99, 'One-Off')">Add 2L &mdash; &pound;42.99</button>
@@ -1515,7 +1519,7 @@
         <p class="desc">1L Early Harvest Tin (&pound;34.99) + 1L Ripe Harvest Tin (&pound;22.99) &mdash; everything you need to cook &amp; finish, with Free UK Delivery.</p>
         <div class="price-line">
           <span class="p-now">&pound;52.99</span>
-          <span class="p-was">Value &pound;57.98</span>
+          <span class="p-was">Combined individual price &pound;57.98</span>
           <span class="p-save">Save &pound;4.99</span>
         </div>
         <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-DUO', 'The Cook & Finish Kitchen Duo', 52.99, 'Bundle')">Add Set &mdash; &pound;52.99</button>
@@ -1531,7 +1535,7 @@
         <p class="desc">500ml Early Harvest + Dried Figs in EVOO + Sun-Dried Tomatoes (420g) + Artisan Olive Oil Soap &mdash; with Free UK Delivery.</p>
         <div class="price-line">
           <span class="p-now">&pound;51.99</span>
-          <span class="p-was">Value &pound;56.96</span>
+          <span class="p-was">Combined individual price &pound;56.96</span>
           <span class="p-save">Save &pound;4.97</span>
         </div>
         <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-LONGA', 'The Longa at Home Mezze Box', 51.99, 'Bundle')">Add Box &mdash; &pound;51.99</button>
@@ -1546,7 +1550,7 @@
         <p class="desc">2&times;500ml Early Harvest + Dried Figs + Sun-Dried Tomatoes + Olive Oil Soap in our rigid presentation box + <strong>Handwritten Gift Note</strong>.</p>
         <div class="price-line">
           <span class="p-now">&pound;74.99</span>
-          <span class="p-was">Value &pound;81.95</span>
+          <span class="p-was">Combined individual price &pound;81.95</span>
           <span class="p-save">Save &pound;6.96 &middot; Gift Ready</span>
         </div>
         <button type="button" class="btn btn-dark btn-full" onclick="addToCart('GFT-GOLD', 'Gold Harvest Collection (5-Item Gift Box)', 74.99, 'Gift Box')">Add Gift Box &mdash; &pound;74.99</button>
@@ -1562,7 +1566,7 @@
         <p class="desc">2L Early Harvest Tin (&pound;62.99) + 1L Ripe Harvest Tin (&pound;22.99) &mdash; our best price per litre, with Free UK Delivery.</p>
         <div class="price-line">
           <span class="p-now">&pound;77.99</span>
-          <span class="p-was">Value &pound;85.98</span>
+          <span class="p-was">Combined individual price &pound;85.98</span>
           <span class="p-save">Save &pound;7.99</span>
         </div>
         <button type="button" class="btn btn-dark btn-full" onclick="addToCart('BND-RES4L', 'The 3L Estate Reserve (2L Early + 1L Ripe)', 77.99, 'Bundle')">Add Reserve &mdash; &pound;77.99</button>
@@ -1577,6 +1581,7 @@
         <h4>Dried Figs in EVOO</h4>
         <div class="p-meta">Ayd&inodot;n figs steeped in cold-pressed EVOO</div>
         <div class="p-val">&pound;15.99</div>
+        <div class="unit-price">£38.07/kg (420g)</div>
         <button type="button" class="btn btn-ghost-dark btn-full" style="padding:9px 12px;font-size:0.74rem;" onclick="addToCart('PAN-FIGS', 'Dried Figs in EVOO', 15.99, 'Pantry')">Add &mdash; &pound;15.99</button>
       </div>
       <div class="pantry-card">
@@ -1584,6 +1589,7 @@
         <h4>Sun-Dried Tomatoes 420g</h4>
         <div class="p-meta">Aegean tomatoes cured in 100% EVOO</div>
         <div class="p-val">&pound;10.99</div>
+        <div class="unit-price">£26.17/kg (420g)</div>
         <button type="button" class="btn btn-ghost-dark btn-full" style="padding:9px 12px;font-size:0.74rem;" onclick="addToCart('PAN-TOM', 'Sun-Dried Tomatoes in EVOO 420g', 10.99, 'Pantry')">Add &mdash; &pound;10.99</button>
       </div>
       <div class="pantry-card">
@@ -1591,6 +1597,7 @@
         <h4>Artisan Olive Oil Soap</h4>
         <div class="p-meta">Traditional bar &middot; Basket add-on (incl. 20% VAT)</div>
         <div class="p-val">&pound;4.99</div>
+        <div class="unit-price">1 bar: £38.38/kg (130g) &middot; 3-pack: £33.31/kg (390g)</div>
         <div style="display:grid;gap:6px;width:100%;">
           <button type="button" class="btn btn-ghost-dark btn-full" style="padding:8px 10px;font-size:0.72rem;" onclick="addToCart('PAN-SOAP', 'Artisan Olive Oil Soap (1 Bar)', 4.99, 'Add-On')">Add 1 &mdash; &pound;4.99</button>
           <button type="button" class="btn btn-dark btn-full" style="padding:8px 10px;font-size:0.72rem;" onclick="addToCart('PAN-SOAP3', 'Artisan Olive Oil Soap (3-Pack)', 12.99, 'Add-On')">3-Pack &mdash; &pound;12.99</button>
@@ -1875,7 +1882,7 @@
     <div class="tot-row"><span>Subtotal</span><span id="tot-sub">&pound;0.00</span></div>
     <div class="tot-row"><span>Delivery</span><span id="tot-ship">&pound;0.00</span></div>
     <div class="tot-row grand"><span>Total</span><span id="tot-grand">&pound;0.00</span></div>
-    <button type="button" id="drawer-checkout-btn" class="btn btn-gold btn-full" onclick="proceedToStripeCheckout()">Proceed to Secure Checkout</button>
+    <button type="button" id="drawer-checkout-btn" class="btn btn-gold btn-full" onclick="proceedToStripeCheckout()">Continue to Secure Stripe Checkout &mdash; &pound;0.00</button>
     <div style="text-align:center;font-size:0.72rem;color:var(--ink-light-muted);margin-top:8px;">&#128274; Powered by Stripe UK &middot; Apple Pay, Google Pay &amp; Cards</div>
   </div>
 </aside>
@@ -1978,7 +1985,7 @@
   function updateModeUI() {
     const isSub = purchaseMode === 'sub' && selectedSize.sub;
     const freq = document.getElementById('sub-freq').value;
-    const unit = freq === 'Bi-Monthly' ? '/60d' : '/mo';
+    const unit = freq === 'Bi-Monthly' ? ' every 2 months' : '/mo';
     document.getElementById('sub-unit').textContent = unit;
     document.getElementById('mode-sub').classList.toggle('active', Boolean(isSub));
     document.getElementById('mode-sub').setAttribute('aria-checked', Boolean(isSub) ? 'true' : 'false');
@@ -2024,6 +2031,9 @@
     renderCart();
   }
 
+  let cartGrandTotal = 0;
+  function checkoutLabel() { return 'Continue to Secure Stripe Checkout — £' + cartGrandTotal.toFixed(2); }
+
   function renderCart() {
     const count = cart.reduce((s, i) => s + i.qty, 0);
     document.getElementById('cart-count').textContent = count;
@@ -2067,6 +2077,9 @@
     document.getElementById('tot-sub').textContent = '£' + subtotal.toFixed(2);
     document.getElementById('tot-ship').textContent = cart.length === 0 ? '—' : (shipping === 0 ? 'FREE' : '£' + shipping.toFixed(2));
     document.getElementById('tot-grand').textContent = '£' + (subtotal + shipping).toFixed(2);
+    cartGrandTotal = subtotal + shipping;
+    const ckBtn = document.getElementById('drawer-checkout-btn');
+    if (ckBtn && !ckBtn.disabled) ckBtn.textContent = checkoutLabel();
     saveCartState();
   }
 
@@ -2125,7 +2138,7 @@
       errBox.style.display = 'block';
     } finally {
       btn.disabled = false;
-      btn.textContent = 'Proceed to Secure Checkout';
+      btn.textContent = checkoutLabel();
     }
   }
 
