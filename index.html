@@ -44,50 +44,139 @@
       ]
     },
     {
-      "@type": "Product",
-      "@id": "https://www.nizolive.co.uk/#eh-500",
-      "name": "NizOlive Memecik Early Harvest Extra Virgin Olive Oil 500ml",
+      "@type": "ProductGroup",
+      "@id": "https://www.nizolive.co.uk/#eh",
+      "productGroupID": "EH",
+      "name": "NizOlive Memecik Early Harvest Extra Virgin Olive Oil",
       "description": "Single-estate, cold-extracted Turkish Memecik Early Harvest Extra Virgin Olive Oil from Germencik, Aydın. Independently ISO/IEC 17025 lab tested (Nov 2025) at 494 mg/kg total polyphenols, 0.25% free fatty acidity, and 2.54 meq/kg peroxide. London IOOC Gold & Japan JOOP Double Gold winner.",
+      "url": "https://www.nizolive.co.uk/#buybox",
       "image": [
         "https://www.nizolive.co.uk/images/bottle-500ml.png",
         "https://www.nizolive.co.uk/images/lifestyle-1.jpg"
       ],
-      "sku": "EH-500",
-      "mpn": "NIZ-EH-500",
       "brand": { "@type": "Brand", "name": "NizOlive" },
       "countryOfOrigin": { "@type": "Country", "name": "Turkey" },
+      "variesBy": "https://schema.org/size",
       "additionalProperty": [
         { "@type": "PropertyValue", "name": "Total Polyphenols (Nov 2025, ISO/IEC 17025)", "value": "494 mg/kg" },
         { "@type": "PropertyValue", "name": "Free Fatty Acidity", "value": "0.25%" },
         { "@type": "PropertyValue", "name": "Peroxide Value", "value": "2.54 meq O2/kg" },
         { "@type": "PropertyValue", "name": "Olive Cultivar", "value": "Memecik (EU Geographical Indication)" }
       ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.nizolive.co.uk/#buybox",
-        "priceCurrency": "GBP",
-        "price": "24.99",
-        "priceValidUntil": "2027-12-31",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "seller": { "@id": "https://www.nizolive.co.uk/#organization" },
-        "shippingDetails": {
-          "@type": "OfferShippingDetails",
-          "shippingRate": { "@type": "MonetaryAmount", "value": "3.95", "currency": "GBP" },
-          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
-          "deliveryTime": {
-            "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 3, "unitCode": "DAY" }
+      "hasVariant": [
+        {
+          "@type": "Product", "@id": "https://www.nizolive.co.uk/#eh-250",
+          "name": "NizOlive Memecik Early Harvest Extra Virgin Olive Oil 250ml",
+          "sku": "EH-250", "mpn": "NIZ-EH-250", "gtin13": "8683434196741", "size": "250ml",
+          "image": ["https://www.nizolive.co.uk/images/bottle-250ml.png"],
+          "brand": { "@type": "Brand", "name": "NizOlive" },
+          "offers": {
+            "@type": "Offer", "url": "https://www.nizolive.co.uk/?sku=EH-250",
+            "priceCurrency": "GBP", "price": "13.99", "priceValidUntil": "2027-12-31",
+            "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition",
+            "seller": { "@id": "https://www.nizolive.co.uk/#organization" },
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": { "@type": "MonetaryAmount", "value": "3.95", "currency": "GBP" },
+              "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+                "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 3, "unitCode": "DAY" }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy", "applicableCountry": "GB",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 30,
+              "returnMethod": "https://schema.org/KeepProduct", "returnFees": "https://schema.org/FreeReturn", "refundType": "https://schema.org/FullRefund"
+            }
           }
         },
-        "hasMerchantReturnPolicy": {
-          "@type": "MerchantReturnPolicy",
-          "applicableCountry": "GB",
-          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-          "merchantReturnDays": 30
+        {
+          "@type": "Product", "@id": "https://www.nizolive.co.uk/#eh-500",
+          "name": "NizOlive Memecik Early Harvest Extra Virgin Olive Oil 500ml",
+          "sku": "EH-500", "mpn": "NIZ-EH-500", "gtin13": "8683434196734", "size": "500ml",
+          "image": ["https://www.nizolive.co.uk/images/bottle-500ml.png"],
+          "brand": { "@type": "Brand", "name": "NizOlive" },
+          "offers": {
+            "@type": "Offer", "url": "https://www.nizolive.co.uk/?sku=EH-500",
+            "priceCurrency": "GBP", "price": "24.99", "priceValidUntil": "2027-12-31",
+            "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition",
+            "seller": { "@id": "https://www.nizolive.co.uk/#organization" },
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": { "@type": "MonetaryAmount", "value": "3.95", "currency": "GBP" },
+              "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+                "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 3, "unitCode": "DAY" }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy", "applicableCountry": "GB",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 30,
+              "returnMethod": "https://schema.org/KeepProduct", "returnFees": "https://schema.org/FreeReturn", "refundType": "https://schema.org/FullRefund"
+            }
+          }
+        },
+        {
+          "@type": "Product", "@id": "https://www.nizolive.co.uk/#eh-1l",
+          "name": "NizOlive Memecik Early Harvest Extra Virgin Olive Oil 1L",
+          "sku": "EH-1L", "mpn": "NIZ-EH-1L", "gtin13": "8683434196765", "size": "1L",
+          "image": ["https://www.nizolive.co.uk/images/early-harvest-1l.png"],
+          "brand": { "@type": "Brand", "name": "NizOlive" },
+          "offers": {
+            "@type": "Offer", "url": "https://www.nizolive.co.uk/?sku=EH-1L",
+            "priceCurrency": "GBP", "price": "34.99", "priceValidUntil": "2027-12-31",
+            "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition",
+            "seller": { "@id": "https://www.nizolive.co.uk/#organization" },
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": { "@type": "MonetaryAmount", "value": "3.95", "currency": "GBP" },
+              "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+                "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 3, "unitCode": "DAY" }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy", "applicableCountry": "GB",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 30,
+              "returnMethod": "https://schema.org/KeepProduct", "returnFees": "https://schema.org/FreeReturn", "refundType": "https://schema.org/FullRefund"
+            }
+          }
+        },
+        {
+          "@type": "Product", "@id": "https://www.nizolive.co.uk/#eh-2l",
+          "name": "NizOlive Memecik Early Harvest Extra Virgin Olive Oil 2L",
+          "sku": "EH-2L", "mpn": "NIZ-EH-2L", "gtin13": "8683434196758", "size": "2L",
+          "image": ["https://www.nizolive.co.uk/images/early-harvest-2l.png"],
+          "brand": { "@type": "Brand", "name": "NizOlive" },
+          "offers": {
+            "@type": "Offer", "url": "https://www.nizolive.co.uk/?sku=EH-2L",
+            "priceCurrency": "GBP", "price": "62.99", "priceValidUntil": "2027-12-31",
+            "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition",
+            "seller": { "@id": "https://www.nizolive.co.uk/#organization" },
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": { "@type": "MonetaryAmount", "value": "0.00", "currency": "GBP" },
+              "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+                "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 3, "unitCode": "DAY" }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy", "applicableCountry": "GB",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 30,
+              "returnMethod": "https://schema.org/KeepProduct", "returnFees": "https://schema.org/FreeReturn", "refundType": "https://schema.org/FullRefund"
+            }
+          }
         }
-      }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -1165,7 +1254,7 @@
     <div>
       <div class="hero-pill">London IOOC Gold &middot; Japan JOOP Gold (&times;2) &middot; Poured Daily at Longa Caf&eacute; Cardiff</div>
       <h1>Single-Estate Aegean Olive Oil. <span>Pressed Within 4 Hours.</span></h1>
-      <p class="hero-sub">Vibrant, emerald-green, and naturally rich in polyphenols &mdash; helping protect blood lipids from oxidative stress with every daily pour.* Direct from our family&rsquo;s Ayd&inodot;n groves to Cardiff, from &pound;24.99 (or &pound;19.99/mo in The Golden Harvest Club).</p>
+      <p class="hero-sub">Vibrant, emerald-green, and pressed within hours. Olive oil polyphenols contribute to the protection of blood lipids from oxidative stress. The beneficial effect is obtained with a daily intake of 20 g of olive oil. Direct from our family&rsquo;s Ayd&inodot;n groves to Cardiff, from &pound;24.99 (or &pound;19.99/mo in The Golden Harvest Club).</p>
       <div class="hero-ctas">
         <a href="#buybox" class="btn btn-gold">Shop Early Harvest &mdash; &pound;24.99</a>
         <a href="#bundles" class="btn btn-ghost">Curated Harvest Sets (Free UK Delivery)</a>
@@ -1186,7 +1275,7 @@
         <div><strong>0.25%</strong><span>Acidity</span></div>
         <div><strong>&lt;4 Hrs</strong><span>Cold Pressed</span></div>
       </div>
-      <div style="font-size:0.68rem;color:var(--ink-light-muted);margin-top:8px;text-align:center;opacity:0.85;">Nov 2025 ISO/IEC 17025 lab verified &middot; *Beneficial effect obtained with 20g daily intake.</div>
+      <div style="font-size:0.68rem;color:var(--ink-light-muted);margin-top:8px;text-align:center;opacity:0.85;">Nov 2025 ISO/IEC 17025 lab verified</div>
     </div>
   </div>
 </section>
@@ -1234,14 +1323,14 @@
 
       <span class="field-label">2. Purchase Option</span>
       <div class="mode-cards" role="radiogroup" aria-label="Purchase option">
-        <div class="mode-card active" id="mode-sub" role="radio" aria-checked="true" tabindex="0" onclick="selectMode('sub')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMode('sub');}">
+        <div class="mode-card" id="mode-sub" role="radio" aria-checked="false" tabindex="0" onclick="selectMode('sub')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMode('sub');}">
           <div class="mode-head">
             <div class="mode-left">
               <span class="radio-dot"></span>
               <div><strong>The Golden Harvest Club</strong><span class="mode-tag" id="sub-tag">Save 20% (&pound;5) &middot; Free UK Delivery</span></div>
             </div>
             <div class="mode-price">
-              <span class="was" id="sub-was">&pound;24.99</span>
+              <span id="sub-was" style="font-size:0.78rem;color:#5A554C;margin-right:6px;">One-time &pound;24.99</span>
               <span class="now" id="sub-now">&pound;19.99</span><span id="sub-unit" style="font-size:0.78rem;color:#5A554C;">/mo</span>
             </div>
           </div>
@@ -1257,7 +1346,7 @@
           <div style="margin:8px 0 0 28px;font-size:0.74rem;color:#5A554C;">Auto-renews at your chosen interval. Renewal reminder emailed beforehand. 14-day cooling-off right; pause, skip, or cancel in 1 click anytime.</div>
         </div>
 
-        <div class="mode-card" id="mode-once" role="radio" aria-checked="false" tabindex="0" onclick="selectMode('once')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMode('once');}">
+        <div class="mode-card active" id="mode-once" role="radio" aria-checked="true" tabindex="0" onclick="selectMode('once')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMode('once');}">
           <div class="mode-head">
             <div class="mode-left">
               <span class="radio-dot"></span>
@@ -1269,7 +1358,7 @@
         </div>
       </div>
 
-      <button type="button" id="buybox-cta" class="btn btn-dark btn-full" onclick="addBuyBoxToCart()">Join Golden Harvest Club &mdash; &pound;19.99/mo</button>
+      <button type="button" id="buybox-cta" class="btn btn-dark btn-full" onclick="addBuyBoxToCart()">Add 500ml to Bag &mdash; &pound;24.99</button>
 
       <div class="buybox-micro">
         <span>&#128274; Apple Pay, Google Pay &amp; Stripe</span>
@@ -1806,7 +1895,7 @@
     ? ''
     : 'https://br-young-term-bht9xpse-api.compute.c-10.eu-central-1.aws.neon.tech';
   let selectedSize = { sku: 'EH-500', size: '500ml', price: 24.99, sub: 19.99, save: 'Save 20% (£5) · Free UK Delivery', img: '/images/bottle-500ml.png' };
-  let purchaseMode = 'sub';
+  let purchaseMode = 'once';
   let fulfilmentMode = localStorage.getItem('niz_fulfilment') === 'collect' ? 'collect' : 'ship';
   let cart = [];
   try {
@@ -1828,6 +1917,21 @@
     document.getElementById('stage-img').src = src;
     document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
     if (btn) btn.classList.add('active');
+  }
+
+  function trackItem(sku, name, variant, price, qty) {
+    return { item_id: sku, item_name: name, item_brand: 'NizOlive', item_variant: variant || '', price: Number(price) || 0, quantity: qty || 1 };
+  }
+  function cartTrackItems() {
+    return cart.map(i => trackItem(i.sku, i.name, i.isSubscription ? ('Club ' + (i.intervalLabel || '')).trim() : (i.meta || 'One-Off'), i.price, i.qty));
+  }
+  function trackEcom(name, items, extra) {
+    if (typeof window.nizTrack !== 'function') return;
+    const value = Math.round(items.reduce((s, i) => s + i.price * i.quantity, 0) * 100) / 100;
+    window.nizTrack(name, Object.assign({ currency: 'GBP', value: value, items: items }, extra || {}));
+  }
+  function trackViewItem() {
+    trackEcom('view_item', [trackItem(selectedSize.sku, 'Early Harvest ' + selectedSize.size, selectedSize.size, selectedSize.price, 1)]);
   }
 
   function selectSize(btn) {
@@ -1853,7 +1957,7 @@
     if (selectedSize.sub) {
       subCard.style.display = 'block';
       subNote.style.display = 'none';
-      document.getElementById('sub-was').textContent = '£' + selectedSize.price.toFixed(2);
+      document.getElementById('sub-was').textContent = 'One-time £' + selectedSize.price.toFixed(2);
       document.getElementById('sub-now').textContent = '£' + selectedSize.sub.toFixed(2);
       document.getElementById('sub-tag').textContent = selectedSize.save;
     } else {
@@ -1862,6 +1966,7 @@
       purchaseMode = 'once';
     }
     updateModeUI();
+    trackViewItem();
   }
 
   function selectMode(mode) {
@@ -1902,6 +2007,7 @@
     if (existing) existing.qty += 1;
     else cart.push({ key, sku, name, price, meta, isSubscription, intervalLabel, freeShip: isSubscription, qty: 1 });
     renderCart();
+    trackEcom('add_to_cart', [trackItem(sku, name, isSubscription ? ('Club ' + (intervalLabel || '')).trim() : (meta || 'One-Off'), price, 1)]);
     openCart();
   }
 
@@ -1965,6 +2071,7 @@
   }
 
   function openCart() {
+    if (cart.length > 0) trackEcom('view_cart', cartTrackItems());
     document.getElementById('cart-drawer').classList.add('open');
     document.getElementById('drawer-backdrop').classList.add('open');
   }
@@ -1983,6 +2090,7 @@
 
   async function proceedToStripeCheckout() {
     if (cart.length === 0) return;
+    trackEcom('begin_checkout', cartTrackItems());
     const errBox = document.getElementById('checkout-err');
     const btn = document.getElementById('drawer-checkout-btn');
     errBox.style.display = 'none';
@@ -2007,6 +2115,7 @@
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Unable to start checkout. Please try again.');
       if (data.checkoutUrl) {
+        try { sessionStorage.setItem('niz_pending_checkout', JSON.stringify(cartTrackItems())); } catch {}
         window.location.href = data.checkoutUrl;
         return;
       }
@@ -2058,6 +2167,16 @@
         const res = await fetch(`${API_BASE}/api/checkout/confirm?session_id=` + encodeURIComponent(sessionId));
         const data = await res.json();
         if (res.ok && data.order) {
+          let pending = [];
+          try { pending = JSON.parse(sessionStorage.getItem('niz_pending_checkout') || '[]'); } catch {}
+          if (!Array.isArray(pending) || !pending.length) pending = cartTrackItems();
+          const txId = String(data.order.id);
+          let seen = false;
+          try { seen = Boolean(localStorage.getItem('niz_tx_' + txId)); } catch {}
+          if (!seen) {
+            trackEcom('purchase', pending, { transaction_id: txId, value: (data.order.total_pence || 0) / 100 });
+            try { localStorage.setItem('niz_tx_' + txId, '1'); sessionStorage.removeItem('niz_pending_checkout'); } catch {}
+          }
           cart = [];
           saveCartState();
           renderCart();
@@ -2079,6 +2198,8 @@
   document.getElementById('fulfil-ship').classList.toggle('active', fulfilmentMode === 'ship');
   document.getElementById('fulfil-collect').classList.toggle('active', fulfilmentMode === 'collect');
   renderCart();
+  updateModeUI();
+  trackViewItem();
 
   // Auto-select matching SKU from Google Shopping / Meta ?sku= deep links
   (function () {
@@ -2088,7 +2209,7 @@
     const pill = document.querySelector('.size-pill[data-sku="' + sku.replace(/"/g, '') + '"]');
     if (pill) {
       selectSize(pill);
-      selectMode('one');
+      selectMode('once');
       return;
     }
     const btns = document.querySelectorAll('button[onclick*="addToCart("]');

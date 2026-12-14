@@ -7,6 +7,10 @@
     }
   }
 
+  window.nizTrack = function (eventName, params) {
+    sendEvent(eventName, params);
+  };
+
   function applyConsent(state) {
     try {
       localStorage.setItem(KEY, state);
@@ -82,12 +86,7 @@
     }
 
     var id = (target.id || '').toLowerCase();
-    var cls = (typeof target.className === 'string' ? target.className : '').toLowerCase();
-    if (/checkout/.test(id) || /checkout/.test(cls) || /checkout|pay now|complete order/i.test(text)) {
-      sendEvent('begin_checkout', { button_text: text });
-    } else if (/add-to-bag|add-to-cart|add-btn/.test(id + ' ' + cls) || /add to (bag|basket|cart)/i.test(text)) {
-      sendEvent('add_to_cart', { button_text: text });
-    } else if (/lab|certificate|coa|polyphenol/i.test(id + ' ' + text) && target.tagName === 'BUTTON') {
+    if (/lab|certificate|coa|polyphenol/i.test(id + ' ' + text) && target.tagName === 'BUTTON') {
       sendEvent('view_lab_report', { button_text: text });
     }
   }, { passive: true });
