@@ -1887,6 +1887,7 @@
     <div class="tot-row"><span>Subtotal</span><span id="tot-sub">&pound;0.00</span></div>
     <div class="tot-row"><span>Delivery</span><span id="tot-ship">&pound;0.00</span></div>
     <div class="tot-row grand"><span>Total</span><span id="tot-grand">&pound;0.00</span></div>
+    <p id="drawer-sub-summary" style="display:none;font-size:0.72rem;line-height:1.5;color:var(--ink-light-muted);margin:0 0 10px;"></p>
     <button type="button" id="drawer-checkout-btn" class="btn btn-gold btn-full" onclick="proceedToStripeCheckout()">Continue to Secure Stripe Checkout &mdash; &pound;0.00</button>
     <div style="text-align:center;font-size:0.72rem;color:var(--ink-light-muted);margin-top:8px;">&#128274; Powered by Stripe UK &middot; Apple Pay, Google Pay &amp; Cards</div>
   </div>
@@ -1901,55 +1902,6 @@
     <button type="button" class="btn btn-gold btn-full" onclick="closeConfirmModal()">Continue Exploring NizOlive</button>
   </div>
 </div>
-
-<div id="portal-modal" class="modal-overlay" onclick="if(event.target===this) closePortalModal()">
-  <div class="modal-box" style="text-align:center;" role="dialog" aria-modal="true" aria-labelledby="portal-title">
-    <span class="eyebrow" style="margin-bottom:6px;">Golden Harvest Club</span>
-    <h3 id="portal-title" style="margin-bottom:10px;">Manage / Cancel Subscription</h3>
-    <form onsubmit="submitPortal(event)">
-      <p style="font-size:0.88rem;color:#DDD7CB;margin:0 0 12px;">Enter the email you subscribed with and we&rsquo;ll open your secure Stripe billing portal.</p>
-      <input type="email" id="portal-email" required autocomplete="email" placeholder="you@example.com" aria-label="Subscriber email" style="width:100%;padding:12px;margin-bottom:10px;border-radius:4px;border:1px solid var(--border-dark);background:#111;color:#FFF;box-sizing:border-box;">
-      <p id="portal-msg" role="status" style="display:none;font-size:0.84rem;color:#DDD7CB;margin:0 0 10px;"></p>
-      <button type="submit" id="portal-btn" class="btn btn-gold btn-full">Open Billing Portal</button>
-      <button type="button" class="btn btn-full" style="margin-top:8px;background:none;color:#DDD7CB;" onclick="closePortalModal()">Close</button>
-    </form>
-  </div>
-</div>
-
-<script>
-  function openPortalModal(e) {
-    if (e) e.preventDefault();
-    document.getElementById('portal-msg').style.display = 'none';
-    document.getElementById('portal-modal').classList.add('open');
-    document.getElementById('portal-email').focus();
-  }
-  function closePortalModal() {
-    document.getElementById('portal-modal').classList.remove('open');
-  }
-  async function submitPortal(e) {
-    e.preventDefault();
-    const msg = document.getElementById('portal-msg');
-    const btn = document.getElementById('portal-btn');
-    const email = document.getElementById('portal-email').value.trim();
-    const fail = () => {
-      msg.innerHTML = 'We couldn&rsquo;t find a subscription for that email. Please email <a href="mailto:hello@nizolive.co.uk" style="color:var(--gold);">hello@nizolive.co.uk</a> and we&rsquo;ll sort it for you.';
-      msg.style.display = 'block';
-    };
-    btn.disabled = true;
-    msg.style.display = 'none';
-    try {
-      const res = await fetch(`${API_BASE}/api/customer-portal`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email })
-      });
-      const data = await res.json().catch(() => ({}));
-      if (res.ok && data.url) { window.location.href = data.url; return; }
-      fail();
-    } catch { fail(); }
-    finally { btn.disabled = false; }
-  }
-</script>
 
 <script>
   const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
@@ -2176,9 +2128,21 @@
     document.getElementById('tot-ship').textContent = cart.length === 0 ? '—' : (shipping === 0 ? 'FREE' : '£' + shipping.toFixed(2));
     document.getElementById('tot-grand').textContent = '£' + (subtotal + shipping).toFixed(2);
     cartGrandTotal = subtotal + shipping;
+    renderSubSummary();
     const ckBtn = document.getElementById('drawer-checkout-btn');
     if (ckBtn && !ckBtn.disabled) ckBtn.textContent = checkoutLabel();
     saveCartState();
+  }
+
+  function renderSubSummary() {
+    const box = document.getElementById('drawer-sub-summary');
+    const subs = cart.filter(i => i.isSubscription);
+    box.style.display = subs.length ? 'block' : 'none';
+    if (!subs.length) { box.textContent = ''; return; }
+    const amount = subs.reduce((s, i) => s + i.price * i.qty, 0).toFixed(2);
+    const interval = subs[0].intervalLabel === 'Bi-Monthly' ? 'every 2 months' : 'every month';
+    const delivery = fulfilmentMode === 'collect' ? 'free Click &amp; Collect' : 'free UK delivery';
+    box.innerHTML = `Fresh harvest on your schedule: &pound;${amount} ${interval} with ${delivery} &mdash; no minimum term. We&rsquo;ll send a friendly heads-up before each renewal, you&rsquo;re covered by a 14-day cooling-off period from your first order, and you can manage or end your plan anytime via our <a href="https://billing.stripe.com/p/login/28E00b6845zy54Jgheb3q00" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">online portal</a>.`;
   }
 
   function openCart() {
@@ -2266,7 +2230,7 @@
 
   document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') {
-      closeCart(); closeConfirmModal(); closePortalModal();
+      closeCart(); closeConfirmModal();
       document.getElementById('mobile-nav').classList.remove('open');
     }
   });
